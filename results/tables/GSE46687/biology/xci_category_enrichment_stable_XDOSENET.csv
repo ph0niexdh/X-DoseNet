@@ -1,0 +1,8 @@
+category,in_signature,signature_size,in_universe,universe,odds_ratio,p_value,fdr,list
+PAR,8,13,22,19963,2278.4,6.56726951596614e-22,4.5970886611762974e-21,stable_XDOSENET
+autosomal,0,13,19174,19963,0.0,5.219155034172588e-19,1.826704261960406e-18,stable_XDOSENET
+escape,5,13,72,19963,185.4757462686567,6.66779080939802e-10,1.5558178555262047e-09,stable_XDOSENET
+other,0,13,48,19963,0.0,1.0,1.0,stable_XDOSENET
+subject,0,13,395,19963,0.0,1.0,1.0,stable_XDOSENET
+unresolved_X,0,13,158,19963,0.0,1.0,1.0,stable_XDOSENET
+variable,0,13,94,19963,0.0,1.0,1.0,stable_XDOSENET

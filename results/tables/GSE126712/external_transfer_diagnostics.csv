@@ -1,0 +1,10 @@
+model,importance,n_features,share_XIST_TSIX_JPX,share_PAR_escape,share_autosomal,top_features,note
+LR,abs coefficient,50,0.03072251861872036,0.11676255401954089,0.8552705507661194,XIST;ATP1A1;TUFM;TULP4;HDAC5,"added in response to peer review; frozen E8 models, weights only"
+RF,impurity,50,0.02,0.11999999999999998,0.8733333333333334,ASMTL;HDAC5;WRNIP1;ATG9A;UBXN1,"added in response to peer review; frozen E8 models, weights only"
+XGB,gain,200,0.768169826727845,0.768169826727845,0.23183017327215502,XIST;TAPBP;WDR81;ASMTL;MAP7D1,"added in response to peer review; frozen E8 models, weights only"
+LASSO,abs coefficient,7,0.1762087767321136,0.4326890938094949,0.5673109061905051,XIST;HDAC5;VPS54;ASMTL;WRNIP1,"added in response to peer review; frozen E8 models, weights only"
+RFE,abs coefficient,50,0.026706400653606313,0.11273112621073288,0.8872688737892672,HDAC5;XIST;TUFM;CD81;MAP7D1,"added in response to peer review; frozen E8 models, weights only"
+EN,abs coefficient,10,0.140185690548924,0.3272461821285356,0.6727538178714643,XIST;VPS54;HDAC5;WRNIP1;SLC25A6,"added in response to peer review; frozen E8 models, weights only"
+XDOSENET,abs coefficient,20,0.11622317813815702,1.0,0.0,XIST;SLC25A6;PUDP;ASMTL;AKAP17A,"added in response to peer review; frozen E8 models, weights only"
+EN_noXIC,abs coefficient,8,0.0,0.1045495272420738,0.8954504727579262,VPS54;WRNIP1;HDAC5;TAPBP;PSMA1,"added in response to peer review; frozen E8 models, weights only"
+XD_noXIC,abs coefficient,19,0.0,1.0000000000000002,0.0,ASMTL;AKAP17A;PUDP;SLC25A6;CD99P1,"added in response to peer review; frozen E8 models, weights only"

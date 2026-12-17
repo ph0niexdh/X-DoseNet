@@ -1,0 +1,63 @@
+# Scientific settings. Every value was fixed before any model was evaluated.
+preprocessing:
+  scale: log2                  # log2(x+1) for nested-CV experiments (paper V-B: "move to log2 values")
+  feature_unit: gene           # gene | probe
+  collapse: max_mean           # probe with the highest TRAINING mean represents its gene
+  impute: median
+evaluation:
+  outer_splits: 5
+  outer_repeats: 5
+  inner_splits: 5
+  tuning_metric: balanced_log_loss  # inner-fold score; AUC saturates with about 8 training controls
+  threshold: 0.5
+  tune_threshold: false
+  bootstrap: 2000
+  permutation_control_runs: 30 # E7: number of shuffled priors
+dosage:
+  # S_g in [0,1]. Keys are assigned by annotation/evidence_scoring.py.
+  S:
+    xi_specific: 1.0                  # transcribed from the inactive X only (XIST)
+    par1: 1.0
+    escape_blood_supported: 1.0       # catalogue escape + scLinaX blood Xi ratio >= threshold
+    escape: 0.75                      # catalogue escape, not measured in blood
+    escape_blood_low: 0.5             # catalogue escape, measured in blood below threshold
+    variable_blood_supported: 0.75
+    variable: 0.4
+    variable_blood_low: 0.2
+    unresolved_blood_supported: 0.4   # no catalogue status, blood Xi ratio >= threshold
+    subject_blood_conflict: 0.25      # catalogue inactive, blood Xi ratio >= threshold
+    par2: 0.4
+    subject: 0.0
+    unresolved: 0.0
+    autosomal: 0.0
+    other: 0.0                        # Y-only, mitochondrial, unplaced
+  blood_xi_ratio_threshold: 0.10      # Tukiainen 2017 / scLinaX convention for escape
+  blood_min_samples: 3
+  B:                                  # B_g = 1 + per_source * min(n independent TS studies naming the gene, max_sources)
+    per_source: 0.25
+    max_sources: 4
+  # Equation (4) penalty:  w_g = max(w_min, 1 / (1 + kappa * S_g * B_g));  w_g = 1 without dosage evidence
+  kappa: 1.0
+  w_min: 0.1
+  sensitivity_kappa: [0.0, 0.5, 1.0, 2.0, 4.0]
+models:
+  elastic_net:
+    alpha: [0.2, 0.5, 0.8]            # L1/L2 balance in Eq. (4)
+    lambda_ratio: [0.8, 0.6, 0.45, 0.3, 0.2, 0.1, 0.05]   # fraction of the fold's lambda_max
+    tol: 1.0e-6
+    max_iter: 20000
+  lasso:
+    lambda_ratio: [0.8, 0.6, 0.45, 0.3, 0.2, 0.1, 0.05]
+  rfe:
+    n_features: [20, 50, 100]
+    step: 0.3
+  final_lr_C: [0.1, 1.0, 10.0]
+  anova_k: [50, 100, 200]
+  logistic_regression: {C: [0.01, 0.1, 1.0]}
+  svm: {C: [1.0, 10.0], gamma: ["scale"]}
+  random_forest: {n_estimators: 300, min_samples_leaf: [1, 2]}
+  xgboost: {n_estimators: [150], max_depth: [2], learning_rate: [0.03, 0.1], subsample: 0.8}
+  baseline:                           # paper section IV-B, fixed in advance
+    k: 100
+    rf_trees: 300
+    xgb: {n_estimators: 150, max_depth: 2, learning_rate: 0.03, subsample: 0.8}

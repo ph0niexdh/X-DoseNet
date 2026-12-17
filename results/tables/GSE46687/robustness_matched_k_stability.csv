@@ -1,0 +1,17 @@
+model,k,folds_reaching_k,stability,low,high,n_candidates,note
+XDOSENET,5,25,0.8953071116010288,0.8533516185134398,0.9372626046886179,19963,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept
+XDOSENET,10,25,0.8629313386458177,0.8332415023293513,0.8926211749622841,19963,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept
+XDOSENET,15,25,0.8930307354677718,0.8717591588820277,0.9143023120535159,19963,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept
+XDOSENET,20,25,0.823990330776045,0.8053503892695507,0.8426302722825393,19963,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept
+EN,5,25,0.5625571032501587,0.48775561673888557,0.6373585897614319,19963,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept
+EN,10,25,0.43104833024273703,0.38717587558466104,0.474920784900813,19963,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept
+EN,15,25,0.43335200409954755,0.3828482474145031,0.483855760784592,19963,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept
+EN,20,25,0.43193087800230645,0.38368278993644106,0.48017896606817184,19963,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept
+XD_noXIC,5,25,0.7919478827361563,0.7594477462490448,0.8244480192232679,19960,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept
+XD_noXIC,10,25,0.8702683375104427,0.8423699247067746,0.8981667503141109,19960,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept
+XD_noXIC,15,25,0.823422857302025,0.7972569972880579,0.8495887173159922,19960,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept
+XD_noXIC,20,25,0.7569231026412571,0.7307194089704843,0.7831267963120299,19960,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept
+EN_noXIC,5,25,0.33916779420362475,0.29564899499698377,0.38268659341026573,19960,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept
+EN_noXIC,10,25,0.34167017543859635,0.307027471005596,0.3763128798715967,19960,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept
+EN_noXIC,15,25,0.35017832372357305,0.3026811134039521,0.397675534043194,19960,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept
+EN_noXIC,20,25,0.34701237044466726,0.3046793075596771,0.38934543332965743,19960,pre-submission robustness analysis; each fold's path followed at its tuned alpha until k genes are kept

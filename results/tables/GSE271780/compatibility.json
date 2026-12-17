@@ -1,0 +1,17 @@
+{
+  "dataset": "GSE271780",
+  "role": "context",
+  "n_samples_total": 10,
+  "tissue": "iPSC-derived granulosa cells",
+  "organism": "Homo sapiens",
+  "platform": "RNA-seq (GPL24676)",
+  "contrasts": [
+    "iPSC_granulosa_45X_vs_46XX"
+  ],
+  "genes": 21563,
+  "duplicate_gene_rows_collapsed": 0,
+  "permitted_roles": [
+    "context"
+  ],
+  "why": "non-blood cultured cells with replicate cultures from few donors; precomputed statistics are not samples"
+}

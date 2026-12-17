@@ -1,0 +1,8 @@
+category,in_signature,signature_size,in_universe,universe,odds_ratio,p_value,fdr,list
+PAR,0,7,22,19963,0.0,1.0,1.0,stable_XD_noDosageGenes
+autosomal,4,7,19174,19963,0.05466875326030256,0.0019103523981835893,0.013372466787285126,stable_XD_noDosageGenes
+escape,0,7,72,19963,0.0,1.0,1.0,stable_XD_noDosageGenes
+other,0,7,48,19963,0.0,1.0,1.0,stable_XD_noDosageGenes
+subject,2,7,395,19963,19.91145038167939,0.007678675610912099,0.026875364638192345,stable_XD_noDosageGenes
+unresolved_X,1,7,158,19963,21.01804670912951,0.05411217751479301,0.12626174753451702,stable_XD_noDosageGenes
+variable,0,7,94,19963,0.0,1.0,1.0,stable_XD_noDosageGenes

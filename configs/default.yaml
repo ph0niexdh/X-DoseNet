@@ -1,0 +1,27 @@
+# X-DoseNet general settings. Nothing here is tuned on results.
+seed: 42
+n_jobs: 8                     # worker processes; 1 = serial
+experiment_id: null           # null = derived from the configuration hash
+paths:
+  raw: data/raw
+  extracted: data/extracted
+  processed: data/processed
+  annotations: data/annotations
+  annotation_sources: data/annotations/sources
+  results: results
+rscript: null                 # null = search PATH and the usual Windows folders
+qc:
+  outlier_robust_z: 3.5
+  duplicate_correlation: 0.9999
+differential_expression:
+  fdr: 0.05
+figures:
+  dpi: 300
+network:
+  string_min_score: 700
+  max_seed_genes: 60
+enrichment:
+  fdr: 0.05
+  min_set: 10
+  max_set: 500
+  gsea_permutations: 1000

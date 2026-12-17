@@ -1,0 +1,148 @@
+{
+  "built": "2026-11-30",
+  "assembly": "GRCh38",
+  "sources": [
+    {
+      "key": "hgnc",
+      "file": "hgnc_complete_set.txt",
+      "source": "HGNC complete set",
+      "url": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt",
+      "present": true,
+      "sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651",
+      "downloaded": "2026-11-30"
+    },
+    {
+      "key": "gencode",
+      "file": "gencode.v47.basic.annotation.gtf.gz",
+      "source": "GENCODE v47 basic (GRCh38)",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_47/gencode.v47.basic.annotation.gtf.gz",
+      "present": true,
+      "sha256": "8858ec2557c2904f91e44aeda762759cd998ce663774245710cb52ad4dc334ee",
+      "downloaded": "2026-11-30"
+    },
+    {
+      "key": "tukiainen",
+      "file": "tukiainen2017_MOESM3.zip",
+      "source": "Tukiainen et al. 2017, doi:10.1038/nature24265",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fnature24265/MediaObjects/41586_2017_BFnature24265_MOESM3_ESM.zip",
+      "present": true,
+      "sha256": "4578fd6801bf17a6b2af48c547816a18c1e7e389638bca2854223ebabe7ae158",
+      "downloaded": "2026-11-30"
+    },
+    {
+      "key": "tomofuji",
+      "file": "tomofuji2024_PMC11406184_suppl.zip",
+      "source": "Tomofuji et al. 2024, doi:10.1016/j.xgen.2024.100625",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11406184/supplementaryFiles",
+      "present": true,
+      "sha256": "776b20574dfdfd8f27c9d759963e8a44b47b1296299258e6d39d2dc937e08a83",
+      "downloaded": "2026-11-30"
+    },
+    {
+      "key": "string_links",
+      "file": "9606.protein.links.v12.0.txt.gz",
+      "source": "STRING v12.0",
+      "url": "https://stringdb-downloads.org/download/protein.links.v12.0/9606.protein.links.v12.0.txt.gz",
+      "present": true,
+      "sha256": "3e22f32572211aa341d5b4bd08d30c32e693e294603202120936872f87719d4f",
+      "downloaded": "2026-11-30"
+    },
+    {
+      "key": "string_info",
+      "file": "9606.protein.info.v12.0.txt.gz",
+      "source": "STRING v12.0",
+      "url": "https://stringdb-downloads.org/download/protein.info.v12.0/9606.protein.info.v12.0.txt.gz",
+      "present": true,
+      "sha256": "144de4b0d98c6a7dfde6ddc2591cf88657f27b989eadff4f501450c3ed1f0f1c",
+      "downloaded": "2026-11-30"
+    },
+    {
+      "key": "reactome",
+      "file": "ReactomePathways.gmt.zip",
+      "source": "Reactome (current release at download)",
+      "url": "https://reactome.org/download/current/ReactomePathways.gmt.zip",
+      "present": true,
+      "sha256": "6056fcd95dc8f09740c8bb64c2765bea1386ce91b9b19cd10bcd45d30451805c",
+      "downloaded": "2026-11-30"
+    },
+    {
+      "key": "go_bp",
+      "file": "GO_Biological_Process_2023.gmt",
+      "source": "GO BP 2023 (Enrichr library)",
+      "url": "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=GO_Biological_Process_2023",
+      "present": true,
+      "sha256": "4be7e1b5ed62ab3a8a4837743fa8c9520fc572c5d28dcad8478ed136189908b9",
+      "downloaded": "2026-11-30"
+    },
+    {
+      "key": "go_cc",
+      "file": "GO_Cellular_Component_2023.gmt",
+      "source": "GO CC 2023 (Enrichr library)",
+      "url": "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=GO_Cellular_Component_2023",
+      "present": true,
+      "sha256": "fe107911f2e69daba2272687a250328c5ffb08b944464ee29bcb158b75d84344",
+      "downloaded": "2026-11-30"
+    },
+    {
+      "key": "go_mf",
+      "file": "GO_Molecular_Function_2023.gmt",
+      "source": "GO MF 2023 (Enrichr library)",
+      "url": "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=GO_Molecular_Function_2023",
+      "present": true,
+      "sha256": "65bcfb8fa0553482b3759c4c091ef8a3428eb319fa7f8dc2bc1828e0133fe17f",
+      "downloaded": "2026-11-30"
+    },
+    {
+      "key": "kegg",
+      "file": "KEGG_2021_Human.gmt",
+      "source": "KEGG 2021 Human (Enrichr library)",
+      "url": "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=KEGG_2021_Human",
+      "present": true,
+      "sha256": "566763b3402ee1f06612cc48b57e2a0f3f92a9a9e7d1871cc2da9f940e2d609a",
+      "downloaded": "2026-11-30"
+    }
+  ],
+  "dosage_settings": {
+    "S": {
+      "xi_specific": 1.0,
+      "par1": 1.0,
+      "escape_blood_supported": 1.0,
+      "escape": 0.75,
+      "escape_blood_low": 0.5,
+      "variable_blood_supported": 0.75,
+      "variable": 0.4,
+      "variable_blood_low": 0.2,
+      "unresolved_blood_supported": 0.4,
+      "subject_blood_conflict": 0.25,
+      "par2": 0.4,
+      "subject": 0.0,
+      "unresolved": 0.0,
+      "autosomal": 0.0,
+      "other": 0.0
+    },
+    "blood_xi_ratio_threshold": 0.1,
+    "blood_min_samples": 3,
+    "B": {
+      "per_source": 0.25,
+      "max_sources": 4
+    },
+    "kappa": 1.0,
+    "w_min": 0.1,
+    "sensitivity_kappa": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ]
+  },
+  "excluded_from_prior": {
+    "Liang 2026 [24]": "derived from GSE46687 and GSE126712 (training and external cohorts)",
+    "Zhang 2020 [13]": "derived from GSE126712 (external cohort)",
+    "Qi 2023 [20]": "derived from GSE46687 (training cohort)",
+    "Xue 2022 [21]": "derived from GSE46687 (training cohort)",
+    "Sim 2025 [22]": "uses GSE46687"
+  },
+  "annotation_sha256": "a0de48ca464f6b1ece0a537621acb7e0f95a2e3f2ceeb7965483d4f7d8acbf05",
+  "n_genes": 45470
+}

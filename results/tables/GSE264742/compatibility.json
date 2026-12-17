@@ -1,0 +1,19 @@
+{
+  "dataset": "GSE264742",
+  "role": "context",
+  "n_samples_total": 52,
+  "tissue": "iPSC-derived neural crest cells",
+  "organism": "Homo sapiens",
+  "platform": "RNA-seq",
+  "contrasts": [
+    "female_donor_45X_vs_46XX",
+    "male_donor1_45X_vs_46XY",
+    "male_donor2_45X_vs_46XY"
+  ],
+  "genes": 15684,
+  "duplicate_gene_rows_collapsed": 180,
+  "permitted_roles": [
+    "context"
+  ],
+  "why": "non-blood cultured cells with replicate cultures from few donors; precomputed statistics are not samples"
+}

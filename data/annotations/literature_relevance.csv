@@ -1,0 +1,81 @@
+symbol,source,doi,snippet
+AGTR2,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"DH1A3, RELN, LDLR, DKK2)and other X chromosome genes (e.g., AGTR2) emerged as having lower expression in 45,X tissues (mean l"
+AKAP17A,Gravholt 2024 [1],10.1093/ejendo/lvae050,"sible key regulators in these net- works103,107,110 as have AKAP17A, CD99, DHRSX, EIF2S3, GTPBP6, JPX, PP2R3B, PUDP, SLC25A6, T"
+AKAP17A,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"es studied with this cut-off, although four genes (SLC25A6, AKAP17A, GTPBP6, ZBED1)didhavelower monosomy X expression in multip"
+AP1S2,Gravholt 2024 [1],10.1093/ejendo/lvae050,"on the X chromosome. They include AR1, CD99, DSF2RA, IL3RA, AP1S2, TLR7, CD40L, FOXP3, XIC, KDM6A, and MECP2.106,111,114,781"
+APLN,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,C25A6 PNPLA4 LONRF2 GTPBP6 TNNI13 CRABP1 APOA2 MYH11 TFCA10 APLN OVCH1-AS1TTR SYNJ2ACTG2 0 10 20 30 −5.0 −2.5 0.0 log2FC −lo
+ASMT,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"were not detected in all tissues (e.g., SHOX, CRLF2, P2RY8, ASMT, XG) (Supplementary Fig. 5 and Supplementary Data 26 and 28"
+ASMTL,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,PAR 1 PLCXD1 GTPBP6 PPP2R3B SHOX CRLF2 CSF2RA IL3RA SLC25A6 ASMTL P2RY8 AKAP17A ASMT DHRSX ZBED1 CD99 XG PAR 2 SPRY3 VAMP7 IL
+ATP7A,Byun 2025 [16],10.3390/ijms26030975,"between the WT and TS cell lines. Among these, five genes (ATP7A, PHKA1, EBP, ZFX, and SMC1A) were suggested to be implicate"
+BCOR,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,Skin Mixed bd XPNPEP2 PUDP 061.0 156.0 Mbp RBBP7 ZFX1 USP9X BCOR DDX3X KDM6A CDK16 KDM5C SMC1A DLG3 EIF2S3 JPX UTY GYG2 AGTR
+CD99,Gravholt 2024 [1],10.1093/ejendo/lvae050,"regulators in these net- works103,107,110 as have AKAP17A, CD99, DHRSX, EIF2S3, GTPBP6, JPX, PP2R3B, PUDP, SLC25A6, TSIX, X"
+CD99,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"FC −log10p.adjusted 46,XY vs 45,X Pancreas AKAP17A ZBED1ZFY CD99 SRY GYG2P1 PRKY DPP10C1QL1 CELA3B EDN3 MRPL23-AS1 KLK1 PAPP"
+CDK16,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,PEP2 PUDP 061.0 156.0 Mbp RBBP7 ZFX1 USP9X BCOR DDX3X KDM6A CDK16 KDM5C SMC1A DLG3 EIF2S3 JPX UTY GYG2 AGTR2 ZFX Chr X XIST T
+CRLF2,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"pt counts, or were not detected in all tissues (e.g., SHOX, CRLF2, P2RY8, ASMT, XG) (Supplementary Fig. 5 and Supplementary D"
+CSF2RA,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"n in all 45,X tissues. In the placenta, lower expression of CSF2RA is demonstrated, likely contributing to immune dysregulatio"
+DDX3X,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"lower expression in monosomy X for EIF1AX/EIF1AY, ZFX/ZFY, DDX3X/DDX3Y, KDM6A/UTY (also known as KDM6C), KDM5C/KDM5D (also k"
+DHRSX,Gravholt 2024 [1],10.1093/ejendo/lvae050,"ators in these net- works103,107,110 as have AKAP17A, CD99, DHRSX, EIF2S3, GTPBP6, JPX, PP2R3B, PUDP, SLC25A6, TSIX, XIST, ZB"
+DHRSX,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,".5 1.0 log2FC −log10p.adjusted 46,XX vs 45,X Kidney AKAP17A DHRSX SLC25A6 PNPLA4 LONRF2 GTPBP6 TNNI13 CRABP1 APOA2 MYH11 TFCA"
+DLG3,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,6.0 Mbp RBBP7 ZFX1 USP9X BCOR DDX3X KDM6A CDK16 KDM5C SMC1A DLG3 EIF2S3 JPX UTY GYG2 AGTR2 ZFX Chr X XIST TSIX XIST TSIX Viu
+EBP,Byun 2025 [16],10.3390/ijms26030975,"T and TS cell lines. Among these, five genes (ATP7A, PHKA1, EBP, ZFX, and SMC1A) were suggested to be implicated in the TS"
+EIF1AX,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"con- sistent and marked lower expression in monosomy X for EIF1AX/EIF1AY, ZFX/ZFY, DDX3X/DDX3Y, KDM6A/UTY (also known as KDM6"
+EIF2S3,Gravholt 2024 [1],10.1093/ejendo/lvae050,"n these net- works103,107,110 as have AKAP17A, CD99, DHRSX, EIF2S3, GTPBP6, JPX, PP2R3B, PUDP, SLC25A6, TSIX, XIST, ZBED1, BDN"
+EIF2S3,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,bp RBBP7 ZFX1 USP9X BCOR DDX3X KDM6A CDK16 KDM5C SMC1A DLG3 EIF2S3 JPX UTY GYG2 AGTR2 ZFX Chr X XIST TSIX XIST TSIX Viuff et a
+FOXP3,Gravholt 2024 [1],10.1093/ejendo/lvae050,"They include AR1, CD99, DSF2RA, IL3RA, AP1S2, TLR7, CD40L, FOXP3, XIC, KDM6A, and MECP2.106,111,114,781 The high-risk polymo"
+GTPBP6,Gravholt 2024 [1],10.1093/ejendo/lvae050,"net- works103,107,110 as have AKAP17A, CD99, DHRSX, EIF2S3, GTPBP6, JPX, PP2R3B, PUDP, SLC25A6, TSIX, XIST, ZBED1, BDNF.103,11"
+GTPBP6,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"d with this cut-off, although four genes (SLC25A6, AKAP17A, GTPBP6, ZBED1)didhavelower monosomy X expression in multiple tissu"
+GYG2,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"SP9X BCOR DDX3X KDM6A CDK16 KDM5C SMC1A DLG3 EIF2S3 JPX UTY GYG2 AGTR2 ZFX Chr X XIST TSIX XIST TSIX Viuff et al.,2023 This"
+IL3RA,Gravholt 2024 [1],10.1093/ejendo/lvae050,"genes on the X chromosome. They include AR1, CD99, DSF2RA, IL3RA, AP1S2, TLR7, CD40L, FOXP3, XIC, KDM6A, and MECP2.106,111,1"
+IL3RA,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,−1 0 1 2 d c PAR 1 PLCXD1 GTPBP6 PPP2R3B SHOX CRLF2 CSF2RA IL3RA SLC25A6 ASMTL P2RY8 AKAP17A ASMT DHRSX ZBED1 CD99 XG PAR 2
+IL9R,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"nd 28). Of note, the three PAR2 region genes (SPRY3, VAMP7, IL9R) also did not show marked differential expression (Fig.3e,"
+JPX,Gravholt 2024 [1],10.1093/ejendo/lvae050,"ks103,107,110 as have AKAP17A, CD99, DHRSX, EIF2S3, GTPBP6, JPX, PP2R3B, PUDP, SLC25A6, TSIX, XIST, ZBED1, BDNF.103,110 Enr"
+JPX,Just 2025 [18],10.1038/s41525-025-00467-5,"conducted. Three X-chromosomal DEGs were found (XIST, TSIX, JPX), all within the X inactivation center, as expected. Howeve"
+JPX,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"itself 2,20,21, including important non-coding RNAs such as JPX (a key regulator of the X inactivation gene, XIST)20,26,30,"
+KDM5C,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"ression of several key genes escaping X inactivation (e.g., KDM5C and KDM6A), several ancestral X-Y gene pairs, and potential"
+KDM6A,Byun 2025 [16],10.3390/ijms26030975,"Among the 44 genes, the expression level of 6 genes (PIN4, KDM6A, MPP1, HDHD1, PHKA1, and RNF113A) was higher in WT male iPS"
+KDM6A,Gravholt 2024 [1],10.1093/ejendo/lvae050,"of genes on the X chromosome and autosomes.107,110 ZFX and KDM6A have been highlighted as possible key regulators in these n"
+KDM6A,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"several key genes escaping X inactivation (e.g., KDM5C and KDM6A), several ancestral X-Y gene pairs, and potentially clinica"
+MAGEH1,Gravholt 2024 [1],10.1093/ejendo/lvae050,"detection costs $15 per test. Employing PCR of the ARSE and MAGEH1 genes, all but one patient with TS was detected (albeit onl"
+MECP2,Gravholt 2024 [1],10.1093/ejendo/lvae050,", DSF2RA, IL3RA, AP1S2, TLR7, CD40L, FOXP3, XIC, KDM6A, and MECP2.106,111,114,781 The high-risk polymorphisms known to be ass"
+MPP1,Byun 2025 [16],10.3390/ijms26030975,"the 44 genes, the expression level of 6 genes (PIN4, KDM6A, MPP1, HDHD1, PHKA1, and RNF113A) was higher in WT male iPSCs com"
+OTC,Gravholt 2024 [1],10.1093/ejendo/lvae050,"nadotrophin analogues, and ovarian tissue cryopreservation (OTC) retrieved following a laparoscopy. Cryopreservation of ooc"
+P2RY8,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"ts, or were not detected in all tissues (e.g., SHOX, CRLF2, P2RY8, ASMT, XG) (Supplementary Fig. 5 and Supplementary Data 26"
+PHKA1,Byun 2025 [16],10.3390/ijms26030975,"n the WT and TS cell lines. Among these, five genes (ATP7A, PHKA1, EBP, ZFX, and SMC1A) were suggested to be implicated in th"
+PIN4,Byun 2025 [16],10.3390/ijms26030975,"e 5B). Among the 44 genes, the expression level of 6 genes (PIN4, KDM6A, MPP1, HDHD1, PHKA1, and RNF113A) was higher in WT m"
+PLCXD1,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,".adjusted 46,XX vs 45,X Pancreas AKAP17A ZBED1 NBPF1 LILRB5 PLCXD1 SCL3A1 GTPBP6 KDM6A SV2B TACR1 FABP4 MRPL23-AS1 CELA2A EDN3"
+PNPLA4,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"−log10p.adjusted 46,XX vs 45,X Kidney AKAP17A DHRSX SLC25A6 PNPLA4 LONRF2 GTPBP6 TNNI13 CRABP1 APOA2 MYH11 TFCA10 APLN OVCH1-A"
+PPP2R3B,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"6,XX 46,XY 45,X SLC25A6 −2 −1 0 1 2 d c PAR 1 PLCXD1 GTPBP6 PPP2R3B SHOX CRLF2 CSF2RA IL3RA SLC25A6 ASMTL P2RY8 AKAP17A ASMT DH"
+PRKX,Rajpathak 2014 [14],10.1371/journal.pone.0100076,"enesis, spermatogenesis, cellular growth and division while PRKX/Y encodes a protein kinase which may be related to macropha"
+PUDP,Gravholt 2024 [1],10.1093/ejendo/lvae050,"as have AKAP17A, CD99, DHRSX, EIF2S3, GTPBP6, JPX, PP2R3B, PUDP, SLC25A6, TSIX, XIST, ZBED1, BDNF.103,110 Enrichment analys"
+PUDP,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,0 log2FC Tissue Pancreas Liver Kidney Skin Mixed bd XPNPEP2 PUDP 061.0 156.0 Mbp RBBP7 ZFX1 USP9X BCOR DDX3X KDM6A CDK16 KDM
+RBBP7,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,eas Liver Kidney Skin Mixed bd XPNPEP2 PUDP 061.0 156.0 Mbp RBBP7 ZFX1 USP9X BCOR DDX3X KDM6A CDK16 KDM5C SMC1A DLG3 EIF2S3 J
+RNF113A,Byun 2025 [16],10.3390/ijms26030975,"sion level of 6 genes (PIN4, KDM6A, MPP1, HDHD1, PHKA1, and RNF113A) was higher in WT male iPSCs compared to TS iPSCs Int. J. M"
+RPS4X,Rajpathak 2014 [14],10.1371/journal.pone.0100076,"ency of X linked genes like ribosomal protein S4, X-linked (RPS4X) [39], zinc finger protein, X-linked (ZFX) [40] and short s"
+SHOX,Gravholt 2024 [1],10.1093/ejendo/lvae050,"ns of the short arm of the X chromosome (Xp22.33) where the SHOX (short stature homeobox) gene resides, frequently have shor"
+SHOX,Rajpathak 2014 [14],10.1371/journal.pone.0100076,"er protein, X-linked (ZFX) [40] and short stature homeobox (SHOX) [15]. Previous studies on human embryonic stem cells [41]"
+SHOX,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"phenotypes such as short stature and cubitus valgus (e.g., SHOX) or cardiac QTc interval duration2,22–24. Monosomy X may al"
+SLC25A6,Gravholt 2024 [1],10.1093/ejendo/lvae050,"ve AKAP17A, CD99, DHRSX, EIF2S3, GTPBP6, JPX, PP2R3B, PUDP, SLC25A6, TSIX, XIST, ZBED1, BDNF.103,110 Enrichment analysis of the"
+SLC25A6,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"all tissues studied with this cut-off, although four genes (SLC25A6, AKAP17A, GTPBP6, ZBED1)didhavelower monosomy X expression"
+SMC1A,Byun 2025 [16],10.3390/ijms26030975,"lines. Among these, five genes (ATP7A, PHKA1, EBP, ZFX, and SMC1A) were suggested to be implicated in the TS phenotype. Howev"
+SMC1A,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,1.0 156.0 Mbp RBBP7 ZFX1 USP9X BCOR DDX3X KDM6A CDK16 KDM5C SMC1A DLG3 EIF2S3 JPX UTY GYG2 AGTR2 ZFX Chr X XIST TSIX XIST TSI
+SPRY3,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"tary Data 26 and 28). Of note, the three PAR2 region genes (SPRY3, VAMP7, IL9R) also did not show marked differential express"
+TBL1X,Just 2025 [18],10.1038/s41525-025-00467-5,"aits and to increased expression of the X-Y homologous gene TBL1X, suggesting a genetic basis, which may lead to neutrophil-d"
+TLR7,Gravholt 2024 [1],10.1093/ejendo/lvae050,"X chromosome. They include AR1, CD99, DSF2RA, IL3RA, AP1S2, TLR7, CD40L, FOXP3, XIC, KDM6A, and MECP2.106,111,114,781 The hi"
+TSIX,Gravholt 2024 [1],10.1093/ejendo/lvae050,"A, CD99, DHRSX, EIF2S3, GTPBP6, JPX, PP2R3B, PUDP, SLC25A6, TSIX, XIST, ZBED1, BDNF.103,110 Enrichment analysis of the dif-"
+TSIX,Just 2025 [18],10.1038/s41525-025-00467-5,"s was conducted. Three X-chromosomal DEGs were found (XIST, TSIX, JPX), all within the X inactivation center, as expected. H"
+TSIX,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"tive log2FC. As expected, the X inactivation genes XIST and TSIX showed higher expression in 46,XX samples compared to 45,X"
+USP9X,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,idney Skin Mixed bd XPNPEP2 PUDP 061.0 156.0 Mbp RBBP7 ZFX1 USP9X BCOR DDX3X KDM6A CDK16 KDM5C SMC1A DLG3 EIF2S3 JPX UTY GYG2
+VAMP7,Gravholt 2024 [1],10.1093/ejendo/lvae050,"scription PCR (RT-PCR) of the combination of SHOX, SRY, and VAMP7 was evaluated.91-93 Sensitivity and specificity for detecti"
+VAMP7,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"ta 26 and 28). Of note, the three PAR2 region genes (SPRY3, VAMP7, IL9R) also did not show marked differential expression (Fi"
+XIST,Byun 2025 [16],10.3390/ijms26030975,"d the acquisition of pluripotency. The expression levels of XIST, which is expressed from Xi, were high in WT fi- broblasts"
+XIST,Gravholt 2024 [1],10.1093/ejendo/lvae050,duals with a ring X chromosome without func- tional loss of XIST seem to have an increased risk of meta- bolic syndrome comp
+XIST,Just 2025 [18],10.1038/s41525-025-00467-5,"ions. All TS individuals lacked the X chromosome p-arm, and XIST expression from the q-arm did not affect the autosomal tran"
+XIST,Rajpathak 2014 [14],10.1371/journal.pone.0100076,ong non-coding RNAs such as X inactive specific transcript (XIST) that are differentially expressed and associated with the
+XIST,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"cess is mediated largely by the non-coding RNA transcripts, XIST/TSIX25,27. It is well established that some genes on the X"
+XPNPEP2,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,0 0.5 1.0 log2FC Tissue Pancreas Liver Kidney Skin Mixed bd XPNPEP2 PUDP 061.0 156.0 Mbp RBBP7 ZFX1 USP9X BCOR DDX3X KDM6A CDK1
+ZBED1,Gravholt 2024 [1],10.1093/ejendo/lvae050,"SX, EIF2S3, GTPBP6, JPX, PP2R3B, PUDP, SLC25A6, TSIX, XIST, ZBED1, BDNF.103,110 Enrichment analysis of the dif- ferentially e"
+ZBED1,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"his cut-off, although four genes (SLC25A6, AKAP17A, GTPBP6, ZBED1)didhavelower monosomy X expression in multiple tissues (Fig"
+ZFX,Byun 2025 [16],10.3390/ijms26030975,"TS cell lines. Among these, five genes (ATP7A, PHKA1, EBP, ZFX, and SMC1A) were suggested to be implicated in the TS pheno"
+ZFX,Gravholt 2024 [1],10.1093/ejendo/lvae050,"network of genes on the X chromosome and autosomes.107,110 ZFX and KDM6A have been highlighted as possible key regulators"
+ZFX,Rajpathak 2014 [14],10.1371/journal.pone.0100076,"n S4, X-linked (RPS4X) [39], zinc finger protein, X-linked (ZFX) [40] and short stature homeobox (SHOX) [15]. Previous stud"
+ZFX,Suntharalingham 2025 [17],10.1038/s42003-025-07699-4,"nd marked lower expression in monosomy X for EIF1AX/EIF1AY, ZFX/ZFY, DDX3X/DDX3Y, KDM6A/UTY (also known as KDM6C), KDM5C/KD"

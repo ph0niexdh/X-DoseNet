@@ -1,0 +1,8 @@
+category,in_signature,signature_size,in_universe,universe,odds_ratio,p_value,fdr,list
+PAR,0,1,22,19963,0.0,1.0,1.0,stable_LASSO
+autosomal,0,1,19174,19963,0.0,0.03952311776787056,0.13833091218754698,stable_LASSO
+escape,1,1,72,19963,inf,0.0036066723438360968,0.025246706406852677,stable_LASSO
+other,0,1,48,19963,0.0,1.0,1.0,stable_LASSO
+subject,0,1,395,19963,0.0,1.0,1.0,stable_LASSO
+unresolved_X,0,1,158,19963,0.0,1.0,1.0,stable_LASSO
+variable,0,1,94,19963,0.0,1.0,1.0,stable_LASSO

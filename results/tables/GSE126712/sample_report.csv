@@ -1,0 +1,71 @@
+gsm,title,characteristics,karyotype,group,tissue,platform,status,reason
+GSM3611681,13880 RNA-Seq,individual: 13880 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,TS,blood / primary lymphocytes,GPL16791,included,
+GSM3611682,14307 RNA-Seq,individual: 14307 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,TS,blood / primary lymphocytes,GPL16791,included,
+GSM3611683,14356 RNA-Seq,individual: 14356 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,control,blood / primary lymphocytes,GPL16791,included,
+GSM3611684,14465 RNA-Seq,individual: 14465 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,TS,blood / primary lymphocytes,GPL16791,included,
+GSM3611685,14552 RNA-Seq,individual: 14552 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,TS,blood / primary lymphocytes,GPL16791,included,
+GSM3611686,14782 RNA-Seq,individual: 14782 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,TS,blood / primary lymphocytes,GPL16791,included,
+GSM3611687,15190 RNA-Seq,individual: 15190 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,TS,blood / primary lymphocytes,GPL16791,included,
+GSM3611688,15622 RNA-Seq,individual: 15622 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,control,blood / primary lymphocytes,GPL16791,included,
+GSM3611689,15830 RNA-Seq,individual: 15830 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,TS,blood / primary lymphocytes,GPL16791,included,
+GSM3611690,15915 RNA-Seq,individual: 15915 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL16791,excluded,"46,XY male control: not part of the 45,X versus 46,XX comparison"
+GSM3611691,15938 RNA-Seq,individual: 15938 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,TS,blood / primary lymphocytes,GPL16791,included,
+GSM3611692,16053 RNA-Seq,individual: 16053 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL16791,excluded,"46,XY male control: not part of the 45,X versus 46,XX comparison"
+GSM3611693,16054 RNA-Seq,individual: 16054 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,control,blood / primary lymphocytes,GPL16791,included,
+GSM3611694,17972 RNA-Seq,individual: 17972 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL16791,excluded,"46,XY male control: not part of the 45,X versus 46,XX comparison"
+GSM3611695,18076 RNA-Seq,individual: 18076 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,control,blood / primary lymphocytes,GPL16791,included,
+GSM3611696,18102 RNA-Seq,individual: 18102 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,control,blood / primary lymphocytes,GPL16791,included,
+GSM3611697,18226 RNA-Seq,individual: 18226 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,control,blood / primary lymphocytes,GPL16791,included,
+GSM3611698,18411 RNA-Seq,individual: 18411 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL16791,excluded,"47,XXY Klinefelter: not part of the 45,X versus 46,XX comparison"
+GSM3611699,18419 RNA-Seq,individual: 18419 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL16791,excluded,"47,XXY Klinefelter: not part of the 45,X versus 46,XX comparison"
+GSM3611700,18426 RNA-Seq,individual: 18426 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,control,blood / primary lymphocytes,GPL16791,included,
+GSM3611701,18447 RNA-Seq,individual: 18447 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,TS,blood / primary lymphocytes,GPL16791,included,
+GSM3611702,18452 RNA-Seq,individual: 18452 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL16791,excluded,"47,XXY Klinefelter: not part of the 45,X versus 46,XX comparison"
+GSM3611703,18463 RNA-Seq,individual: 18463 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,TS,blood / primary lymphocytes,GPL16791,included,
+GSM3611704,18465 RNA-Seq,individual: 18465 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL16791,excluded,"46,XY male control: not part of the 45,X versus 46,XX comparison"
+GSM3611705,18466 RNA-Seq,individual: 18466 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL16791,excluded,"47,XXY Klinefelter: not part of the 45,X versus 46,XX comparison"
+GSM3611706,18467 RNA-Seq,individual: 18467 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL16791,excluded,"46,XY male control: not part of the 45,X versus 46,XX comparison"
+GSM3611707,18499 RNA-Seq,individual: 18499 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL16791,excluded,"47,XXY Klinefelter: not part of the 45,X versus 46,XX comparison"
+GSM3611708,18501 RNA-Seq,individual: 18501 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,control,blood / primary lymphocytes,GPL16791,included,
+GSM3611709,18525 RNA-Seq,individual: 18525 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL16791,excluded,"47,XXY Klinefelter: not part of the 45,X versus 46,XX comparison"
+GSM3611710,18576 RNA-Seq,individual: 18576 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,control,blood / primary lymphocytes,GPL16791,included,
+GSM3611711,18632 RNA-Seq,individual: 18632 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL16791,excluded,"47,XXY Klinefelter: not part of the 45,X versus 46,XX comparison"
+GSM3611712,18665 RNA-Seq,individual: 18665 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL16791,excluded,"46,XY male control: not part of the 45,X versus 46,XX comparison"
+GSM3611713,18707 RNA-Seq,individual: 18707 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL16791,excluded,"46,XY male control: not part of the 45,X versus 46,XX comparison"
+GSM3611714,18805 RNA-Seq,individual: 18805 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL16791,excluded,"46,XY male control: not part of the 45,X versus 46,XX comparison"
+GSM3611715,18825 RNA-Seq,individual: 18825 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,TS,blood / primary lymphocytes,GPL16791,included,
+GSM3611716,18833 RNA-Seq,individual: 18833 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL16791,excluded,"47,XXY Klinefelter: not part of the 45,X versus 46,XX comparison"
+GSM3611717,18886 RNA-Seq,individual: 18886 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL16791,excluded,"47,XXY Klinefelter: not part of the 45,X versus 46,XX comparison"
+GSM3611718,18968 RNA-Seq,individual: 18968 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,TS,blood / primary lymphocytes,GPL16791,included,
+GSM3611719,19018 RNA-Seq,individual: 19018 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL16791,excluded,"46,XY male control: not part of the 45,X versus 46,XX comparison"
+GSM3611720,19117 RNA-Seq,individual: 19117 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,control,blood / primary lymphocytes,GPL16791,included,
+GSM3611721,19150 RNA-Seq,individual: 19150 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL16791,excluded,"47,XXY Klinefelter: not part of the 45,X versus 46,XX comparison"
+GSM3611722,19169 RNA-Seq,individual: 19169 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL16791,excluded,"46,XY male control: not part of the 45,X versus 46,XX comparison"
+GSM3611723,19170 RNA-Seq,individual: 19170 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL16791,excluded,"46,XY male control: not part of the 45,X versus 46,XX comparison"
+GSM3611724,19171 RNA-Seq,individual: 19171 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL16791,excluded,"47,XXY Klinefelter: not part of the 45,X versus 46,XX comparison"
+GSM3611725,19197 RNA-Seq,individual: 19197 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL16791,excluded,"47,XXY Klinefelter: not part of the 45,X versus 46,XX comparison"
+GSM3611726,19198 RNA-Seq,individual: 19198 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL16791,excluded,"46,XY male control: not part of the 45,X versus 46,XX comparison"
+GSM3611727,19293 RNA-Seq,individual: 19293 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,control,blood / primary lymphocytes,GPL16791,included,
+GSM3611728,19355 RNA-Seq,individual: 19355 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL16791,excluded,"47,XXY Klinefelter: not part of the 45,X versus 46,XX comparison"
+GSM3611729,19360 RNA-Seq,individual: 19360 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL16791,excluded,"47,XXY Klinefelter: not part of the 45,X versus 46,XX comparison"
+GSM3611730,19361 RNA-Seq,individual: 19361 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL16791,excluded,"46,XY male control: not part of the 45,X versus 46,XX comparison"
+GSM3611731,19406 RNA-Seq,individual: 19406 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,control,blood / primary lymphocytes,GPL16791,included,
+GSM3611732,19426 RNA-Seq,individual: 19426 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,control,blood / primary lymphocytes,GPL16791,included,
+GSM3611733,19484 RNA-Seq,individual: 19484 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,TS,blood / primary lymphocytes,GPL16791,included,
+GSM3611734,19630 RNA-Seq,individual: 19630 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,control,blood / primary lymphocytes,GPL16791,included,
+GSM3611735,14465 Methylation,individual: 14465 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,,blood / primary lymphocytes,GPL18573,excluded,not an expression sample (requires {'title': 'RNA-Seq'})
+GSM3611736,15190 Methylation,individual: 15190 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,,blood / primary lymphocytes,GPL18573,excluded,not an expression sample (requires {'title': 'RNA-Seq'})
+GSM3611737,15938 Methylation,individual: 15938 | chromosomes: XO | tissue: blood | cell type: primary lymphocytes,XO,,blood / primary lymphocytes,GPL18573,excluded,not an expression sample (requires {'title': 'RNA-Seq'})
+GSM3611738,18076 Methylation,individual: 18076 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,,blood / primary lymphocytes,GPL18573,excluded,not an expression sample (requires {'title': 'RNA-Seq'})
+GSM3611739,18467 Methylation,individual: 18467 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL18573,excluded,not an expression sample (requires {'title': 'RNA-Seq'})
+GSM3611740,18665 Methylation,individual: 18665 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL18573,excluded,not an expression sample (requires {'title': 'RNA-Seq'})
+GSM3611741,18886 Methylation,individual: 18886 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL18573,excluded,not an expression sample (requires {'title': 'RNA-Seq'})
+GSM3611742,19117 Methylation,individual: 19117 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,,blood / primary lymphocytes,GPL18573,excluded,not an expression sample (requires {'title': 'RNA-Seq'})
+GSM3611743,19150 Methylation,individual: 19150 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL18573,excluded,not an expression sample (requires {'title': 'RNA-Seq'})
+GSM3611744,19169 Methylation,individual: 19169 | chromosomes: XY | tissue: blood | cell type: primary lymphocytes,XY,,blood / primary lymphocytes,GPL18573,excluded,not an expression sample (requires {'title': 'RNA-Seq'})
+GSM3611745,19197 Methylation,individual: 19197 | chromosomes: XXY | tissue: blood | cell type: primary lymphocytes,XXY,,blood / primary lymphocytes,GPL18573,excluded,not an expression sample (requires {'title': 'RNA-Seq'})
+GSM3611746,19293 Methylation,individual: 19293 | chromosomes: XX | tissue: blood | cell type: primary lymphocytes,XX,,blood / primary lymphocytes,GPL18573,excluded,not an expression sample (requires {'title': 'RNA-Seq'})
+GSM3611747,GM23916 Hi-C,chromosomes: XO | cell line: GM23916 | cell type: lymphoblastoid cell,XO,,lymphoblastoid cell / lymphoblastoid cell,GPL20301,excluded,not an expression sample (requires {'title': 'RNA-Seq'})
+GSM3611748,GM17879 Hi-C,chromosomes: XXY | cell line: GM17879 | cell type: lymphoblastoid cell,XXY,,lymphoblastoid cell / lymphoblastoid cell,GPL20301,excluded,not an expression sample (requires {'title': 'RNA-Seq'})
+GSM3611749,GM12878 Hi-C,chromosomes: XX | cell line: GM12878 | cell type: lymphoblastoid cell,XX,,lymphoblastoid cell / lymphoblastoid cell,GPL20301,excluded,not an expression sample (requires {'title': 'RNA-Seq'})
+GSM3611750,ID00016 Hi-C,chromosomes: XY | cell line: ID00016 | cell type: lymphoblastoid cell,XY,,lymphoblastoid cell / lymphoblastoid cell,GPL20301,excluded,not an expression sample (requires {'title': 'RNA-Seq'})

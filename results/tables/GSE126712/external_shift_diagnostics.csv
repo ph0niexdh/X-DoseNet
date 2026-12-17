@@ -1,0 +1,34 @@
+model,item,value,note
+(all genes),external z-score SD (training = 1),2.6580686537824407,post-hoc description after the one-time test; no threshold or model was changed
+(all genes),fraction of external values with |z| > 3,0.16875081630749136,post-hoc description after the one-time test; no threshold or model was changed
+(all genes),fraction of external genes with TPM = 0 per sample (tied lowest rank),0.22388469073607611,post-hoc description after the one-time test; no threshold or model was changed
+LR,"mean logit, external controls",12.289538677761852,post-hoc description after the one-time test; no threshold or model was changed
+LR,"mean logit, external TS",12.490350298157747,post-hoc description after the one-time test; no threshold or model was changed
+LR,fraction of external controls with P(TS) >= 0.5,1.0,post-hoc description after the one-time test; no threshold or model was changed
+RF,"mean logit, external controls",1.4650901636760183,post-hoc description after the one-time test; no threshold or model was changed
+RF,"mean logit, external TS",1.4840041753216968,post-hoc description after the one-time test; no threshold or model was changed
+RF,fraction of external controls with P(TS) >= 0.5,1.0,post-hoc description after the one-time test; no threshold or model was changed
+SVM,"mean logit, external controls",0.5556801930361311,post-hoc description after the one-time test; no threshold or model was changed
+SVM,"mean logit, external TS",0.5515180765070712,post-hoc description after the one-time test; no threshold or model was changed
+SVM,fraction of external controls with P(TS) >= 0.5,1.0,post-hoc description after the one-time test; no threshold or model was changed
+XGB,"mean logit, external controls",1.2252298593521118,post-hoc description after the one-time test; no threshold or model was changed
+XGB,"mean logit, external TS",3.0775322914123535,post-hoc description after the one-time test; no threshold or model was changed
+XGB,fraction of external controls with P(TS) >= 0.5,0.7857142857142857,post-hoc description after the one-time test; no threshold or model was changed
+LASSO,"mean logit, external controls",8.116382398724072,post-hoc description after the one-time test; no threshold or model was changed
+LASSO,"mean logit, external TS",14.274966063771302,post-hoc description after the one-time test; no threshold or model was changed
+LASSO,fraction of external controls with P(TS) >= 0.5,1.0,post-hoc description after the one-time test; no threshold or model was changed
+RFE,"mean logit, external controls",12.860880164493315,post-hoc description after the one-time test; no threshold or model was changed
+RFE,"mean logit, external TS",13.978651544470635,post-hoc description after the one-time test; no threshold or model was changed
+RFE,fraction of external controls with P(TS) >= 0.5,1.0,post-hoc description after the one-time test; no threshold or model was changed
+EN,"mean logit, external controls",7.165303923148079,post-hoc description after the one-time test; no threshold or model was changed
+EN,"mean logit, external TS",11.998154607356234,post-hoc description after the one-time test; no threshold or model was changed
+EN,fraction of external controls with P(TS) >= 0.5,1.0,post-hoc description after the one-time test; no threshold or model was changed
+XDOSENET,"mean logit, external controls",2.7661999302882134,post-hoc description after the one-time test; no threshold or model was changed
+XDOSENET,"mean logit, external TS",16.178443650473934,post-hoc description after the one-time test; no threshold or model was changed
+XDOSENET,fraction of external controls with P(TS) >= 0.5,0.9285714285714286,post-hoc description after the one-time test; no threshold or model was changed
+EN_noXIC,"mean logit, external controls",8.794171557635433,post-hoc description after the one-time test; no threshold or model was changed
+EN_noXIC,"mean logit, external TS",9.982057889850616,post-hoc description after the one-time test; no threshold or model was changed
+EN_noXIC,fraction of external controls with P(TS) >= 0.5,1.0,post-hoc description after the one-time test; no threshold or model was changed
+XD_noXIC,"mean logit, external controls",6.017566286781973,post-hoc description after the one-time test; no threshold or model was changed
+XD_noXIC,"mean logit, external TS",19.529966640697918,post-hoc description after the one-time test; no threshold or model was changed
+XD_noXIC,fraction of external controls with P(TS) >= 0.5,1.0,post-hoc description after the one-time test; no threshold or model was changed

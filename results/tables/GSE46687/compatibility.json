@@ -1,0 +1,25 @@
+{
+  "dataset": "GSE46687",
+  "role": "training",
+  "n_samples_total": 36,
+  "n_samples_included": 36,
+  "n_features": 54675,
+  "sample_groups": {
+    "TS": 26,
+    "control": 10
+  },
+  "tissue": "peripheral blood mononuclear cells",
+  "organism": "Homo sapiens",
+  "platform": "GPL570",
+  "data_scale": "linear",
+  "gene_identifier_type": "affy_probe",
+  "missing_values": 0,
+  "distinct_genes": 19963,
+  "genes_with_multiple_features": 10755,
+  "issues": [],
+  "advice": [],
+  "permitted_roles": [
+    "training"
+  ],
+  "role_is_permitted": true
+}

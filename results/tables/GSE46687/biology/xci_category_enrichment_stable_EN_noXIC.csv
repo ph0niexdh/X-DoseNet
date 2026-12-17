@@ -1,0 +1,8 @@
+category,in_signature,signature_size,in_universe,universe,odds_ratio,p_value,fdr,list
+PAR,2,10,22,19963,249.1625,5.189236537797456e-05,0.0003632465576458219,stable_EN_noXIC
+autosomal,8,10,19174,19963,0.16424919127621831,0.05687864196072124,0.19907524686252434,stable_EN_noXIC
+escape,0,10,72,19963,0.0,1.0,1.0,stable_EN_noXIC
+other,0,10,48,19963,0.0,1.0,1.0,stable_EN_noXIC
+subject,0,10,395,19963,0.0,1.0,1.0,stable_EN_noXIC
+unresolved_X,0,10,158,19963,0.0,1.0,1.0,stable_EN_noXIC
+variable,0,10,94,19963,0.0,1.0,1.0,stable_EN_noXIC

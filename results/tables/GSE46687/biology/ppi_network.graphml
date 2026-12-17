@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="score" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="ACAP1" />
+    <node id="AKAP17A" />
+    <node id="ASMTL" />
+    <node id="ATG9A" />
+    <node id="B3GAT3" />
+    <node id="CARD11" />
+    <node id="CD99" />
+    <node id="CDC25B" />
+    <node id="COPG1" />
+    <node id="CSF2RA" />
+    <node id="DGKK" />
+    <node id="DHRSX" />
+    <node id="DNAJB2" />
+    <node id="EIF1AX" />
+    <node id="FLNA" />
+    <node id="FXR2" />
+    <node id="GALNT1" />
+    <node id="GZMM" />
+    <node id="HDAC5" />
+    <node id="IL3RA" />
+    <node id="JAK3" />
+    <node id="KDM6A" />
+    <node id="MYL9" />
+    <node id="NEURL4" />
+    <node id="P2RY8" />
+    <node id="PIM2" />
+    <node id="PPM1G" />
+    <node id="PSMA1" />
+    <node id="PUDP" />
+    <node id="PXN" />
+    <node id="RAB37" />
+    <node id="RASA3" />
+    <node id="SEPTIN6" />
+    <node id="SH3BP2" />
+    <node id="SLC25A6" />
+    <node id="SMC1A" />
+    <node id="TAPBP" />
+    <node id="TEF" />
+    <node id="UBE2O" />
+    <node id="USP10" />
+    <node id="ZG16B" />
+    <edge source="AKAP17A" target="SLC25A6">
+      <data key="d0">754</data>
+    </edge>
+    <edge source="AKAP17A" target="ASMTL">
+      <data key="d0">910</data>
+    </edge>
+    <edge source="ASMTL" target="DHRSX">
+      <data key="d0">773</data>
+    </edge>
+    <edge source="ASMTL" target="SLC25A6">
+      <data key="d0">890</data>
+    </edge>
+    <edge source="CD99" target="CSF2RA">
+      <data key="d0">715</data>
+    </edge>
+    <edge source="CSF2RA" target="SLC25A6">
+      <data key="d0">785</data>
+    </edge>
+    <edge source="FLNA" target="PXN">
+      <data key="d0">989</data>
+    </edge>
+    <edge source="IL3RA" target="JAK3">
+      <data key="d0">848</data>
+    </edge>
+    <edge source="MYL9" target="PXN">
+      <data key="d0">732</data>
+    </edge>
+  </graph>
+</graphml>

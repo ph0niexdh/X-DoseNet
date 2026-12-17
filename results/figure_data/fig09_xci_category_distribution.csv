@@ -1,0 +1,11 @@
+category,panel,annotated X genes,measured on GPL570,FDR < 0.05,blood measured,no XCI evidence,"other tissues only (fibroblast, LCL, hybrids, GTEx)"
+PAR,counts,38.0,22.0,9.0,,,
+escape,counts,79.0,72.0,10.0,,,
+variable,counts,99.0,94.0,7.0,,,
+subject,counts,422.0,395.0,28.0,,,
+unresolved_X,counts,1330.0,158.0,4.0,,,
+PAR,evidence,,,,14.0,19.0,5.0
+escape,evidence,,,,27.0,0.0,52.0
+variable,evidence,,,,17.0,0.0,82.0
+subject,evidence,,,,97.0,0.0,325.0
+unresolved_X,evidence,,,,11.0,1319.0,0.0

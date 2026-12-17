@@ -1,0 +1,67 @@
+# One stanza per dataset. Labels use exact matches on a metadata field, never keyword search.
+datasets:
+  GSE46687:
+    role: training
+    organism: Homo sapiens
+    tissue: peripheral blood mononuclear cells
+    platform: GPL570
+    adapter: geo_array
+    series_matrix: GSE46687_series_matrix.txt.gz
+    soft: GSE46687_family.soft.gz
+    raw_tar: GSE46687_RAW.tar
+    id_type: affy_probe
+    declared_scale: linear       # paper section IV-A; verified against the data in 'prepare'
+    transform: log2p1
+    expected: {TS: 26, control: 10, features: 54675}
+    label:
+      field: karyotype
+      map: {"46XX": control, "45Xm": TS, "45Xp": TS}
+  GSE126712:
+    role: external_validation
+    organism: Homo sapiens
+    tissue: peripheral blood mononuclear cells (girls with TS and controls; Zhang et al. 2020, PNAS 117:4864; GEO lists "primary lymphocytes")
+    platform: RNA-seq (GPL16791, GPL18573, GPL20301)
+    adapter: geo_rsem
+    soft: GSE126712_family.soft.gz
+    raw_tar: GSE126712_RAW.tar
+    rsem_value: TPM
+    id_type: ensembl_gene
+    declared_scale: tpm
+    transform: none              # within-sample ranks are scale free
+    expected: {TS: 14, control: 14}
+    label:
+      field: chromosomes
+      require: {title: "RNA-Seq"}
+      map: {"XO": TS, "XX": control}
+      exclude:
+        "XY": "46,XY male control: not part of the 45,X versus 46,XX comparison"
+        "XXY": "47,XXY Klinefelter: not part of the 45,X versus 46,XX comparison"
+  GSE264742:
+    role: context
+    organism: Homo sapiens
+    tissue: iPSC-derived neural crest cells
+    platform: RNA-seq
+    adapter: context
+    soft: GSE264742_family.soft.gz
+    counts: GSE264742_counts.csv.gz
+    de_tables:
+      GSE264742_DEG.csv.gz:
+        feature: gene_name
+        id_type: hgnc_symbol
+        contrasts:
+          female_donor_45X_vs_46XX: {lfc: fXO_log2FoldChange, padj: fXO_padj}
+          male_donor1_45X_vs_46XY: {lfc: mXO1_log2FoldChange, padj: mXO1_padj}
+          male_donor2_45X_vs_46XY: {lfc: mXO2_log2FoldChange, padj: mXO2_padj}
+  GSE271780:
+    role: context
+    organism: Homo sapiens
+    tissue: iPSC-derived granulosa cells
+    platform: RNA-seq (GPL24676)
+    adapter: context
+    series_matrix: GSE271780_series_matrix.txt.gz
+    de_tables:
+      GSE271780_condition_disease_vs_control_result.csv.gz:
+        feature: feature
+        id_type: ensembl_gene
+        contrasts:
+          iPSC_granulosa_45X_vs_46XX: {lfc: log2FoldChange, padj: padj}

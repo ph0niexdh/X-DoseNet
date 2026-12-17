@@ -1,0 +1,10 @@
+# Usage: Rscript run_rma.R <directory with CEL[.gz]> <output.csv>
+self <- sub("^--file=", "", grep("^--file=", commandArgs(), value = TRUE))
+lib <- file.path(dirname(dirname(normalizePath(self))), "r_library")
+if (dir.exists(lib)) .libPaths(c(lib, .libPaths()))
+a <- commandArgs(trailingOnly = TRUE)
+if (!requireNamespace("affy", quietly = TRUE)) stop("Package 'affy' missing: BiocManager::install(c('affy','hgu133plus2cdf'))")
+files <- list.files(a[1], pattern = "\\.CEL(\\.gz)?$", ignore.case = TRUE, full.names = TRUE)
+if (!length(files)) stop("No CEL files in ", a[1])
+e <- affy::justRMA(filenames = files)
+write.csv(Biobase::exprs(e), a[2])

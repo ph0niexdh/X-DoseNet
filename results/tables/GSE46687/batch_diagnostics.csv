@@ -1,0 +1,4 @@
+test,n_features,n_samples,positives,balanced_accuracy,roc_auc,mcc,interpretation
+Karyotype from exogenous spike-in controls only,45,36,26,0.9115384615384616,0.9230769230769231,0.8003146234472394,well above 0.5 AUC means hybridisation batch alone predicts karyotype
+"Scan year 2008 vs 2006 within TS (all probe sets, top 100)",54675,26,19,1.0,1.0,1.0,well above 0.5 AUC means scan batch changes expression strongly in one karyotype
+Karyotype from non-sex-chromosome probe sets only (top 100),40246,36,26,0.9115384615384616,0.9576923076923077,0.8003146234472394,cannot separate autosomal biology from batch

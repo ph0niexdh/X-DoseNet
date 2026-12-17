@@ -1,0 +1,31 @@
+{
+  "dataset": "GSE126712",
+  "role": "external_validation",
+  "n_samples_total": 54,
+  "n_samples_included": 27,
+  "n_features": 41718,
+  "sample_groups": {
+    "control": 14,
+    "TS": 13
+  },
+  "tissue": "primary lymphocytes",
+  "organism": "Homo sapiens",
+  "platform": "RNA-seq (GPL16791, GPL18573, GPL20301)",
+  "data_scale": "linear",
+  "gene_identifier_type": "ensembl_gene",
+  "missing_values": 0,
+  "distinct_genes": 41718,
+  "genes_with_multiple_features": 0,
+  "shared_genes_with_training": 19850,
+  "fraction_of_training_genes": 0.994,
+  "issues": [],
+  "advice": [
+    "pooling into training needs an explicit batch design and is never automatic"
+  ],
+  "permitted_roles": [
+    "external_validation",
+    "internal_validation",
+    "context"
+  ],
+  "role_is_permitted": true
+}
