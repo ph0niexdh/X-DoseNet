@@ -123,4 +123,4 @@ results/          tables, figures (PNG+PDF), figure_data, models, logs, reports
 ## Citation and licence
 
 If you use this code, please cite the accompanying manuscript (details will be added on publication).
-Licence: to be added by the authors before public release.
+Licence: MIT (see [LICENSE](LICENSE)). Copyright (c) 2026 Dharini KH.
