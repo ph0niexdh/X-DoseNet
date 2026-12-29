@@ -114,7 +114,7 @@ ABLATION_LABEL = {
     "XDOSENET": "X-DoseNet, all genes", "XD_DC": "X-DoseNet + category scores D_c", "XD_noSubject": "X-DoseNet without subject",
     "XD_noVariable": "X-DoseNet without variable escape", "XD_noEscape": "X-DoseNet without escape and XIST",
     "XD_noEscapeKeepXIST": "X-DoseNet without escape, XIST kept", "XD_noXIST": "X-DoseNet without XIST", "XD_noPAR": "X-DoseNet without PAR",
-    "XD_noXIC": "X-DoseNet without XIST/TSIX/JPX", "XD_noDosageGenes": "X-DoseNet without PAR/escape/variable",
+    "XD_noXIC": "X-DoseNet without XIST/TSIX/JPX", "XD_noDosageGenes": "X-DoseNet without PAR/escape/variable/XIST",
     "XD_Xlinked": "X-DoseNet, X-linked genes only", "XD_PARescape": "X-DoseNet, PAR + escape + XIST only", "EN": "Elastic Net, all genes",
     "EN_noXIC": "Elastic Net without XIST/TSIX/JPX", "EN_autosomal": "Elastic Net, autosomal only"}
 
