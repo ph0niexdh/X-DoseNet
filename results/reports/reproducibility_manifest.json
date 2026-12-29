@@ -116,6 +116,22 @@
     }
   ],
   "stages": {
+    "GSE126712__calibration-shift": {
+      "stage": "calibration-shift",
+      "dataset": "GSE126712",
+      "status": "completed",
+      "finished_utc": "2026-12-29T03:22:50+00:00",
+      "config_hash": "0ca8aab6e8d6",
+      "seed": 42,
+      "outputs": {
+        "results/tables/GSE126712/external_shift_contributions.csv": "fb383deb6d112781a99628d0ce0904602815b4e027a0b86af1819689a03e1e6a",
+        "results/tables/GSE126712/external_shift_diagnostics.csv": "61b46f23610ddeedc2c69b700618434f25d6b41bc55e8ef5e6039676ba108c26",
+        "results/tables/GSE126712/external_shift_fold_refits.csv": "219a883376bda32c8a01ea9d2802c9ab2895287e74c2559dfec152911d077d0e",
+        "results/tables/GSE126712/external_shift_sample_logits.csv": "c2a85c62e497afb78611412ef957223e9831380a34b9e3dd15c01ed5074dc051",
+        "results/tables/GSE126712/external_shift_scores.csv": "a5a8ced73747b7a982089d5b8ebac82370d8a8b62dcef3b79ed2eb7bd3650091",
+        "results/tables/GSE126712/external_shift_zeros.csv": "2e080ac340dd1b7181c1ea6c97403fc817bc821c200f88b1b9b48944a030f24b"
+      }
+    },
     "GSE126712__prepare": {
       "stage": "prepare",
       "dataset": "GSE126712",
@@ -146,6 +162,17 @@
       "outputs": {
         "results/tables/GSE126712/external_reviewer_baselines.csv": "2b14f246a2c748b61d654272be9028b93e8e85bba0a8cd0471e558662e04c314",
         "results/models/GSE46687/frozen_reviewer_baselines_for_GSE126712.joblib": "c2f1f13fd6a0f0f067d3c651d2481f3f60831f6f1fdd91410d5052f2c7619a60"
+      }
+    },
+    "GSE126712__robustness-rank-score": {
+      "stage": "robustness-rank-score",
+      "dataset": "GSE126712",
+      "status": "completed",
+      "finished_utc": "2026-12-17T14:16:30+00:00",
+      "config_hash": "0ca8aab6e8d6",
+      "seed": 42,
+      "outputs": {
+        "results/tables/GSE126712/external_rank_score.csv": "ddeb601c84f3331f0abe6d6c94963bc3cf9018f737bfae925ac05d04cb114ffc"
       }
     },
     "GSE126712__validate": {
@@ -188,20 +215,20 @@
       "stage": "ablation",
       "dataset": "GSE46687",
       "status": "completed",
-      "finished_utc": "2026-12-09T08:26:21+00:00",
+      "finished_utc": "2026-12-29T03:21:17+00:00",
       "config_hash": "0ca8aab6e8d6",
       "seed": 42,
       "outputs": {
-        "results/tables/GSE46687/ablation_calibration.csv": "c31e6be393ad99a7f6e414fd16c8e3f85be9ff4dcc7235195c67d31938e1b3bf",
-        "results/tables/GSE46687/ablation_chosen_parameters.csv": "df4060a30c40cc25ef79938a4b7d79c401ac9f457633aaac79f9262d6a54d4c2",
-        "results/tables/GSE46687/ablation_comparison_vs_XDOSENET.csv": "88c0c1e71ca84b531d03d5790fc9d07f34dbaaf13ab2b7cb57d54fda5bb12917",
-        "results/tables/GSE46687/ablation_fold_summary.csv": "a9b65bbafe38c97868de57e970de8b57a30f7e3f4245bd349e4caa8505038610",
-        "results/tables/GSE46687/ablation_folds.csv": "f40e50ea14d0fa2fb6129695713a673946b2a6f97390d925ec4d814e5d8b67a4",
-        "results/tables/GSE46687/ablation_pooled_metrics.csv": "3aebdce90ebce02db35a807406ddde2ee2b783450c4477fd4fcb5184ebed4400",
-        "results/tables/GSE46687/ablation_pooled_probabilities.csv": "e366e8b8c34b3b28b94ab46cef707fed2eecc78c42cbbccaba744f0822210fce",
-        "results/tables/GSE46687/ablation_predictions.csv": "abd39a561e2ad0cf8022dcd9ef186bb7d58da4db659482364d797b540ec49bcb",
-        "results/tables/GSE46687/ablation_selection_frequency.csv": "6814f112893dba03a6a1f7d43967fb2d99fbbbb2fb64cf5d4c57d5b24566f286",
-        "results/tables/GSE46687/ablation_stability.csv": "fc59469aea09aa57adac2d543be1534b0de38c47bca57699e2b5a835180d3506"
+        "results/tables/GSE46687/ablation_calibration.csv": "716d0b7eddf96cf856ee15b2f684e3778a72efedbf9a3c7db92a7043ce0f81f8",
+        "results/tables/GSE46687/ablation_chosen_parameters.csv": "2849d9ba38f2ef7452fc03aaaad3083857cbec35e19f8094e4a81fc9dafa4151",
+        "results/tables/GSE46687/ablation_comparison_vs_XDOSENET.csv": "cc9ee6130be38876a4d438f5c1f89d5828b099d37ae2b38798fc28712287c7ba",
+        "results/tables/GSE46687/ablation_fold_summary.csv": "dc5d6ef8db17e4d6a67c6fa1c8b6737a12bd99abf0ea20d1ece865dd570c22ba",
+        "results/tables/GSE46687/ablation_folds.csv": "98b70dca198e2fa5e87ed436e9cd66f29701e80188e684e46f7ecebc66df1d24",
+        "results/tables/GSE46687/ablation_pooled_metrics.csv": "c06f7bbb722382bfc5a43ef76a761c7896c88495ec58eea41e1c655d81031c68",
+        "results/tables/GSE46687/ablation_pooled_probabilities.csv": "df4077dfd5c7c3c84442be89d6fbe506cddf71afebec40250ca41254d4c21224",
+        "results/tables/GSE46687/ablation_predictions.csv": "ff76ab59dc238f9d6afe020117458ec4e0b6e38163f3c16b218a88937749923d",
+        "results/tables/GSE46687/ablation_selection_frequency.csv": "d06bec7a3cc30eca5c42f947c0922ae33d66aeb8bc1f642307be1e3478743b0b",
+        "results/tables/GSE46687/ablation_stability.csv": "bf1f1ab010a7f0b0efac16dc9a81efc2f2fcdba19b38ba64213dfe34d6aa94cd"
       }
     },
     "GSE46687__baseline": {
@@ -238,52 +265,53 @@
       "stage": "biology",
       "dataset": "GSE46687",
       "status": "completed",
-      "finished_utc": "2026-12-09T08:28:49+00:00",
+      "finished_utc": "2026-12-29T03:21:49+00:00",
       "config_hash": "0ca8aab6e8d6",
       "seed": 42,
       "outputs": {
-        "results/tables/GSE46687/biology/context_concordance.csv": "0595052991e1fdd5dc27d68bf469cf70f4f8a25a0f52ca21c1fb5319e75833b5",
+        "results/tables/GSE46687/biology/context_concordance.csv": "32a7d0267753ce940f2f8d66d1e7c0f9d7e8ee7eecc054bfeae26f95f2bcad91",
+        "results/tables/GSE46687/biology/context_concordance_summary.csv": "fb09f902ca90c285c52669514d075ae7d2d865449415dbffcd9a23e1972f33ed",
         "results/tables/GSE46687/biology/gene_lists.csv": "5062e0a73fa7d637f7a21e3cf3ef7d732e6d197a154a91d37a0c19f7829e2c77",
         "results/tables/GSE46687/biology/gsea_preranked_limma_t.csv": "df338604ec48f1411ab9b91a579ee500eb1ffdb01e9ee5ab5e22ac588e9de1dc",
         "results/tables/GSE46687/biology/ora_all.csv": "011a49817befc51068dc09e7b672f5f621c44ac932117f6b94dbdd4d6e05f996",
         "results/tables/GSE46687/biology/ppi_edges.csv": "4732df5b38ab9231ef7d88de2df181bf468e2c7db366b5c1b3cc425faf385dd8",
         "results/tables/GSE46687/biology/ppi_nodes.csv": "b35ad6d47a38bc8cb4926bb362620ebf01a7007d8e64a76311be52e3929bb98e",
-        "results/tables/GSE46687/biology/xci_category_enrichment_DE_down_in_TS.csv": "0475766a7901394f97e4d8d65c8e1de20965424cb706261d1311a496943599cc",
-        "results/tables/GSE46687/biology/xci_category_enrichment_DE_up_in_TS.csv": "5d5d883f2d5070928ffcefcd395df8e714f78507442643751f69267e42159fc8",
-        "results/tables/GSE46687/biology/xci_category_enrichment_stable_EN.csv": "2609aa760f1f45837bf1632d41148915628221411e42c4fec65238a68a1d7ac1",
-        "results/tables/GSE46687/biology/xci_category_enrichment_stable_EN_noXIC.csv": "d18028dce5b3a5453d8c0b9e6f9b8f21fe5937d6078b9b77f4e2b71e14130ec6",
-        "results/tables/GSE46687/biology/xci_category_enrichment_stable_LASSO.csv": "8a3235fee91eaa7e84ffd82f682492f4646846b92f0e0d062f54f34e0b5f59b5",
-        "results/tables/GSE46687/biology/xci_category_enrichment_stable_XD_noDosageGenes.csv": "707a2d8113c40b89f6c6aafdefb05de9dd3b05845a235e8e87f7d9a4794f7ce9",
-        "results/tables/GSE46687/biology/xci_category_enrichment_stable_XD_noXIC.csv": "c08d078ff9c2aafb7830fc2b619c4acede96158d2af1124e7c07836caecafb7e",
-        "results/tables/GSE46687/biology/xci_category_enrichment_stable_XDOSENET.csv": "5630c95d36c49c0705b6687abf2dcea93d1a2de2e697dfd5bd2db2e6dff9b48d"
+        "results/tables/GSE46687/biology/xci_category_enrichment_DE_down_in_TS.csv": "7d5166c7453e743f7c5288b85a3aa8e1d6c40a9ac7f848e1d465c25cabaa2708",
+        "results/tables/GSE46687/biology/xci_category_enrichment_DE_up_in_TS.csv": "3c58fea73d6e6d442a783caab915a20a14686ed7665896b4789153ec146bc0db",
+        "results/tables/GSE46687/biology/xci_category_enrichment_stable_EN.csv": "0c10f2942da34d88138998843b95b37c45a77a80bce64ef953dbd74638ff3c39",
+        "results/tables/GSE46687/biology/xci_category_enrichment_stable_EN_noXIC.csv": "74d860ff8677631311470eeadbaabf02ebb3af7c18ca734d0e002623a1e05495",
+        "results/tables/GSE46687/biology/xci_category_enrichment_stable_LASSO.csv": "1219c9faf6b7a88f6fa4896507ef3289777fd7cb1742dca9b6574a6711dea583",
+        "results/tables/GSE46687/biology/xci_category_enrichment_stable_XD_noDosageGenes.csv": "4942965252eb6bf679606d73e7c2373a09a301160eda71678534a1b0dfeb1c5e",
+        "results/tables/GSE46687/biology/xci_category_enrichment_stable_XD_noXIC.csv": "8bd8221c67d4ccdfd8b9a2222f058994699f5a713abecbe87fd6ff936c59b182",
+        "results/tables/GSE46687/biology/xci_category_enrichment_stable_XDOSENET.csv": "ddc2574800e47185c67b40ba31427068289760733136a9ee2f2b4327a6f6f0e6"
       }
     },
     "GSE46687__differential-expression": {
       "stage": "differential-expression",
       "dataset": "GSE46687",
       "status": "completed",
-      "finished_utc": "2026-12-09T08:22:19+00:00",
+      "finished_utc": "2026-12-29T03:20:28+00:00",
       "config_hash": "0ca8aab6e8d6",
       "seed": 42,
       "outputs": {
-        "results/tables/GSE46687/de_limma_gene.csv": "9289683e2fdfa43905f690dd3a44da39dd691fce52e876d69e8b429cc3b269c3",
-        "results/tables/GSE46687/de_limma_probe.csv": "1bca0ed88a88b63650fa497b35104d279e46e3447cb3b682626c5bd18fd82d9d",
-        "results/tables/GSE46687/de_welch_linear_probe.csv": "ddba9da67cc91be0084b3809605919f26110a53719fff80a3f4b21474625056d",
-        "results/tables/GSE46687/de_welch_log2_gene.csv": "942b875399b32002db59c4b32daad4f760e157bda560f01bc76971a5715d008e",
-        "results/tables/GSE46687/de_welch_log2_probe.csv": "41ba8f25d9bcd832232a20739c000918710a58e8d97e01fcce711f42e39a538d"
+        "results/tables/GSE46687/de_limma_gene.csv": "38475fd2c18313b51b1f40de79f86151a7181bbaabbd3801bb525bb5abda2006",
+        "results/tables/GSE46687/de_limma_probe.csv": "d522bb3366b01e214a3d653713eb907a39742c47976a900473e7dd65ecb5ee2c",
+        "results/tables/GSE46687/de_welch_linear_probe.csv": "4dd31636d3704fc0f59059ddcd9f18008d51f83896e99222f5855c6223c3139a",
+        "results/tables/GSE46687/de_welch_log2_gene.csv": "4cc2d08ed07275adde110ae59d7e6ae80efee9a2e436e407dfc3a618e50e4721",
+        "results/tables/GSE46687/de_welch_log2_probe.csv": "1e8d4d2357df81d1f43b5fa92d211b8e1c36f0ac3ada4379d77ff97df725d864"
       }
     },
     "GSE46687__explain": {
       "stage": "explain",
       "dataset": "GSE46687",
       "status": "completed",
-      "finished_utc": "2026-12-09T08:28:20+00:00",
+      "finished_utc": "2026-12-29T03:20:28+00:00",
       "config_hash": "0ca8aab6e8d6",
       "seed": 42,
       "outputs": {
-        "results/tables/GSE46687/shap/EN_category_share.csv": "7dfcc967345ade4d5b7871995e6ba758c8ed7a6b22878e2acf62d5f3f05d8d25",
+        "results/tables/GSE46687/shap/EN_category_share.csv": "a5dd4fbd9b3942170b3aca35715086166eb28e848a0c589a4b539007d221e3a8",
         "results/tables/GSE46687/shap/EN_foldwise.csv": "87c5b0a82b23593a610a4e1a133c04b89d788ac3196694ce0d6d1c14f018cd67",
-        "results/tables/GSE46687/shap/EN_gene_ranking.csv": "6bfb3d80db0733ad1cc40bd884e6707da91cdf35d2eb15acbd511b49c1d66ec4",
+        "results/tables/GSE46687/shap/EN_gene_ranking.csv": "6d4e00dac5e32fe73bfe0cda7c6b910c1790364e83d547bb6ae46358b26e6e40",
         "results/tables/GSE46687/shap/EN_noXIC_category_share.csv": "48f1ccf45ae3c3efe9f71d6a1bc7e3a52e7354b9f724d6121efba4ed010ce4a1",
         "results/tables/GSE46687/shap/EN_noXIC_foldwise.csv": "fb558ce817ac89d60fbba4828d7d7ffe73beda75a70d1b550d85389e67e05c58",
         "results/tables/GSE46687/shap/EN_noXIC_gene_ranking.csv": "c24a65e74600b31c84ebf96c7b68fbc85c11247ed7fa6ed17400abf4ecbec9d7",
@@ -291,26 +319,26 @@
         "results/tables/GSE46687/shap/EN_noXIC_per_sample_mean.csv": "3ea4145d47f6f63a456dfb5fef9fd16d0877e9bb2c8be923f283c24f46096041",
         "results/tables/GSE46687/shap/EN_per_sample_held_out.csv": "0e4163c482c5a37c0e0ee03807450be78552f2af33dd597fc9a8aa6f4e0e32a3",
         "results/tables/GSE46687/shap/EN_per_sample_mean.csv": "652e532abf3a512a16a6a06c70ff27b01b1ded8ad985c3ac90a61e58c1dcc2c6",
-        "results/tables/GSE46687/shap/LASSO_category_share.csv": "74a6f7e2a5d289b9748b8b9d67c02524be3d24cec9fe1ea047e5440dcf5e9959",
+        "results/tables/GSE46687/shap/LASSO_category_share.csv": "7de7a96e9c6636eb1748a2c2c57a48d4d28f96ad8bb92877306f718dc7a42824",
         "results/tables/GSE46687/shap/LASSO_foldwise.csv": "c86d7d0efb5986bf3c44be9bb854fba7ac5584ae0c82b1d4445979b0337e0ac9",
-        "results/tables/GSE46687/shap/LASSO_gene_ranking.csv": "e76014136598acebcffe75ac670be37bcaeeefaaeb5bdf48043651f199791446",
+        "results/tables/GSE46687/shap/LASSO_gene_ranking.csv": "590f74c2704679287ada19b8bc65e5deb5a64b37d1ed58d01b2877fd19d5a06b",
         "results/tables/GSE46687/shap/LASSO_per_sample_held_out.csv": "7b7e43d4673b81e638450096c7ec7c6af4af289cca63020faca0353684f5ec80",
         "results/tables/GSE46687/shap/LASSO_per_sample_mean.csv": "22be027bd214c35907177d0cb8c7dcda7cd19d9e09a6dcc7df364d135cf54e48",
-        "results/tables/GSE46687/shap/LR_category_share.csv": "a98f1f258aa2fa35849e5dfa572f22da4e308a61270dacd2dec9ba36a9390152",
+        "results/tables/GSE46687/shap/LR_category_share.csv": "de22e6fb320c44e597029eea290d3f0947eb70b7e877852d8130642fdad8cfdf",
         "results/tables/GSE46687/shap/LR_foldwise.csv": "9b60b96d687cd159d519dc2cd5f2c80b3e01429c0c7d981a5a8b086b40dbec6a",
-        "results/tables/GSE46687/shap/LR_gene_ranking.csv": "8045cbd40a105463f49741a3a70a5af905f546a18bf42f4f68d4991b7acc5edd",
+        "results/tables/GSE46687/shap/LR_gene_ranking.csv": "af10a25a68e933e334efd595048a3b96aafff1e8cad7452a6ce1d5aa85b8c7a6",
         "results/tables/GSE46687/shap/LR_per_sample_held_out.csv": "60cd6a8b460adc2d7f171c52087537736b99e3d8bbd327458aa9124fce85484c",
         "results/tables/GSE46687/shap/LR_per_sample_mean.csv": "542f98f3a2a1a5afe7896368a17c7c4afd916be0a32c71f1cdcc288b859fb8aa",
         "results/tables/GSE46687/shap/paper_rf_all_samples_shap.csv": "409163caf40827be224f00bc126f31c3d3cd0460828ed12926b022264d996b60",
         "results/tables/GSE46687/shap/paper_rf_all_samples_shap_values.csv": "c052720bd40e1f74aa97890eaaccf656be54025fb1cdd4b7831f322c7bc992f4",
-        "results/tables/GSE46687/shap/RF_category_share.csv": "94058b1cc2244396ab3263842241d19cda9fc8a5605699c926468447c1b1bd90",
+        "results/tables/GSE46687/shap/RF_category_share.csv": "bb8fdce54ff49f8baf18c99f65cafde2aaf34c023ddb895c9f7d8556248bd98a",
         "results/tables/GSE46687/shap/RF_foldwise.csv": "5a7bf106ce8ee849f32e4212af5ba97e04fe5bb435659ca941b1d0fcc7fdce7e",
-        "results/tables/GSE46687/shap/RF_gene_ranking.csv": "4ea9dad7cdbe9479e9b4c5f7d80406dcf791651da56f106283be4384869d7696",
+        "results/tables/GSE46687/shap/RF_gene_ranking.csv": "0a7c19619a2c669aece92c0f6ca3fc124f703b44c23fd05488072ec5c62dbe1d",
         "results/tables/GSE46687/shap/RF_per_sample_held_out.csv": "2e15433df6b171ee7bc378745e2d33ab43b5e081dbc04200a625b8c888282714",
         "results/tables/GSE46687/shap/RF_per_sample_mean.csv": "b73c9fe6a5d35c88fc6fe6bd549f541dfa4b744bde60c229e1aabcc531c96ca0",
-        "results/tables/GSE46687/shap/RFE_category_share.csv": "1c894e80cd3a5ebc3f4f0f51f5e9a495e8249df5d8d77615bc8f90c4d0dede76",
+        "results/tables/GSE46687/shap/RFE_category_share.csv": "0b5df638884748f2aa7c525fc3bf433b153bc3e0a6dc6b1efbd8271f5b85cfa8",
         "results/tables/GSE46687/shap/RFE_foldwise.csv": "11acf322ea4f669a798bd35856080dc74c0cd0f73caa9ce2a067137796336d28",
-        "results/tables/GSE46687/shap/RFE_gene_ranking.csv": "82901777e36b9277a4a4ee4e6a7f06316777d517c3b81a76e4018f5d7cb54b37",
+        "results/tables/GSE46687/shap/RFE_gene_ranking.csv": "dd7dcc1b64ea8404cf2db2c3a7d5c8cc7cbfe8f6b638a27a3f0b15510fdd8362",
         "results/tables/GSE46687/shap/RFE_per_sample_held_out.csv": "90ec7acc01bcdade65139e88ddd34d54b5d830654824adfd2805d3b4ed2586ed",
         "results/tables/GSE46687/shap/RFE_per_sample_mean.csv": "e7d417e6f7e3647e0352df616ddac25a26c6bc67d81e5496e8b3bacda60ee478",
         "results/tables/GSE46687/shap/shap_vs_de.csv": "3cc28e83dfe347c004e2b50bea9c44f7b135590a005005bccf2b138274908354",
@@ -319,14 +347,14 @@
         "results/tables/GSE46687/shap/XD_noXIC_gene_ranking.csv": "598fcb6d5e7eb0d5952c2ab9f2e846713e53d2e28c535e2414dc85b984f5defd",
         "results/tables/GSE46687/shap/XD_noXIC_per_sample_held_out.csv": "7d3199f485e87bad40572f4eb4c4fe9a2155804bc8d4e27ce9148c61968cd695",
         "results/tables/GSE46687/shap/XD_noXIC_per_sample_mean.csv": "ca33dd5c2ca11c8e4f9cd9a4b3e97d6843f6bf6ab3dfa7f701c0db787e6beb84",
-        "results/tables/GSE46687/shap/XDOSENET_category_share.csv": "14bc737d54f8d68f1d1aae3d74dd1f35f7273817d85aeba3fb3888dfa4eca7f4",
+        "results/tables/GSE46687/shap/XDOSENET_category_share.csv": "5970704384976c58f5030dcef5bd774a66fe4c45e1829a796ed4b23c95b3c1d0",
         "results/tables/GSE46687/shap/XDOSENET_foldwise.csv": "92e2d67077b9e3f2465510149965a32cdfd808d6a4e08063dbe7881476305c2b",
-        "results/tables/GSE46687/shap/XDOSENET_gene_ranking.csv": "206da0609bfea0e088af809ff02b37bacc31437b74db18912062ef1ef92edb53",
+        "results/tables/GSE46687/shap/XDOSENET_gene_ranking.csv": "ea8fb856423161c8c8c8352c9cee5dbb876c32abdab843569e352087f3d9c89d",
         "results/tables/GSE46687/shap/XDOSENET_per_sample_held_out.csv": "c7b29c7b7d1420304a51268b01599a4213784cc132f94a7492a240593d4addff",
         "results/tables/GSE46687/shap/XDOSENET_per_sample_mean.csv": "a445592180e9df1e00af1a3eb303c8df02e2cd7f8830db36dd91c0dda2743863",
-        "results/tables/GSE46687/shap/XGB_category_share.csv": "8a9212ea47b659982180d308c0b94f83473b696e8cb9d1c5bb4a32eaa5acacc8",
+        "results/tables/GSE46687/shap/XGB_category_share.csv": "ebeb0fb0553a92fcfcdcacd25c6440ad17873a764f47408aaa56e466ac6efdf7",
         "results/tables/GSE46687/shap/XGB_foldwise.csv": "1546db778bb33bcc7e5f0f8358a1488830b5f8891ffaf981a18ddbd36e7f2e17",
-        "results/tables/GSE46687/shap/XGB_gene_ranking.csv": "cd7d9cbe7d1b98c13df1da0871e1195a86c2e59adc45ca482ce5000c4ff084bd",
+        "results/tables/GSE46687/shap/XGB_gene_ranking.csv": "5c372e5e2d0a066e0ebb6518170d701c65a4d4cb7db9685c8d9119787a15283d",
         "results/tables/GSE46687/shap/XGB_per_sample_held_out.csv": "f0b8be4a1512c344eadfc839f5bc6fa0b3312e281a990692d52a208fe0d37603",
         "results/tables/GSE46687/shap/XGB_per_sample_mean.csv": "20d64247a5415284a52b2f7ddcacca2298eae32547fbfc97b15f3a9ee5a123a2"
       }
@@ -523,6 +551,26 @@
         "results/tables/GSE46687/reviewer_baselines_predictions.csv": "d0802dd0a14b650c4b78caf2075bee5c3d1c4ff01bc91b395569bb5487d1187c",
         "results/tables/GSE46687/reviewer_baselines_selection_frequency.csv": "12cc375903be7011872c5dec4f6cf9a88cc4a19b2abc8df61b52359f54950b87",
         "results/tables/GSE46687/reviewer_baselines_stability.csv": "acf63a4c9d055eb373751c2b356bbf7e0b4dd5d90b33cd910624b401acd4abc9"
+      }
+    },
+    "GSE46687__robustness": {
+      "stage": "robustness",
+      "dataset": "GSE46687",
+      "status": "completed",
+      "finished_utc": "2026-12-17T14:15:05+00:00",
+      "config_hash": "0ca8aab6e8d6",
+      "seed": 42,
+      "outputs": {
+        "results/tables/GSE46687/robustness_calibration.csv": "51e26db28dd6f5418558588cda683deb5dff6516626d26cd691f91839d57582b",
+        "results/tables/GSE46687/robustness_chosen_parameters.csv": "0299cfde7fd0d93f14365c89e0cc158a53b445d8244a0c3c5f1812669d47ec56",
+        "results/tables/GSE46687/robustness_comparison_vs_XDOSENET.csv": "756e13297b500cac3ca45ace5c7384f56563004fd1ca3e652c8cf7b838d81418",
+        "results/tables/GSE46687/robustness_fold_summary.csv": "6b1b793d18cd09fd4cf78399714fe69fedf866a31ac2f2aa8bf52aa0bb3db928",
+        "results/tables/GSE46687/robustness_folds.csv": "645e802a709ebafa2401ee54691d5295c9ad9ae3d1672b48d5a867e76d502ebc",
+        "results/tables/GSE46687/robustness_pooled_metrics.csv": "f6b868c88668f2be3dd942d87a5bb9f3bd6e4e4f4f3735c3f545b5b7f6d16143",
+        "results/tables/GSE46687/robustness_pooled_probabilities.csv": "db714c071be3f06a67517b26da0f997d9f7c1fe81389cce3d1303d92e3542494",
+        "results/tables/GSE46687/robustness_predictions.csv": "c04a20fec584e4bf0da6a35bb6b6c284b17f90a6832c23537488b0d48703a917",
+        "results/tables/GSE46687/robustness_selection_frequency.csv": "2d14e272a56d5712f2c9d6cd3612ace3cc55e1938302594eb719adbb13ee7af0",
+        "results/tables/GSE46687/robustness_stability.csv": "020be57186d2742fe3d89f29ef628091b8cd01f4ce885dc810d7ba1fbb9f8b62"
       }
     },
     "GSE46687__sensitivity": {

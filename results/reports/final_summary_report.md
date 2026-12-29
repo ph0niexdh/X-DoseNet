@@ -1,6 +1,6 @@
 # X-DoseNet final summary report
 
-Generated 2026-12-15 11:32. Experiment `xdn-0ca8aab6e8d6`, seed 42. Every number below is read from files the pipeline wrote; nothing is typed in by hand.
+Generated 2026-12-29 19:58. Experiment `xdn-0ca8aab6e8d6`, seed 42. Every number below is read from files the pipeline wrote; nothing is typed in by hand.
 
 X-DoseNet is a research framework. Nothing here is a clinical or diagnostic claim; karyotyping remains the diagnostic test.
 
@@ -9,16 +9,16 @@ X-DoseNet is a research framework. Nothing here is a clinical or diagnostic clai
 | Stage | Status | Finished (UTC) |
 |---|---|---|
 | Stage 1 preprocessing | completed | 2026-12-09T08:19:51+00:00 |
-| Stage 2 differential expression | completed | 2026-12-09T08:22:19+00:00 |
+| Stage 2 differential expression | completed | 2026-12-29T03:20:28+00:00 |
 | Batch negative controls | completed | 2026-12-09T08:22:22+00:00 |
 | Paper baseline reproduction | completed | 2026-12-09T08:22:52+00:00 |
 | E1-E5 nested CV (+ FS-1, FS-2, XGBoost) | completed | 2026-12-09T08:23:03+00:00 |
-| E6 ablations | completed | 2026-12-09T08:26:21+00:00 |
+| E6 ablations | completed | 2026-12-29T03:21:17+00:00 |
 | E7 prior permutation control | completed | 2026-12-09T08:27:25+00:00 |
 | Dosage-weight sensitivity | completed | 2026-12-09T08:26:27+00:00 |
 | Internal nested CV of the E8 rank pipeline | completed | 2026-12-09T08:29:16+00:00 |
-| Stage 6 SHAP | completed | 2026-12-09T08:28:20+00:00 |
-| Stage 7 biology | completed | 2026-12-09T08:28:49+00:00 |
+| Stage 6 SHAP | completed | 2026-12-29T03:20:28+00:00 |
+| Stage 7 biology | completed | 2026-12-29T03:21:49+00:00 |
 | prepare GSE46687 (training) | completed | 2026-12-09T08:19:51+00:00 |
 | prepare GSE126712 (external_validation) | completed | 2026-12-09T08:20:25+00:00 |
 | prepare GSE264742 (context) | completed | 2026-12-09T08:21:42+00:00 |
@@ -135,6 +135,8 @@ Ablations (E6; each row compared with X-DoseNet in `ablation_comparison_vs_XDOSE
 | XD_noDosageGenes | 0.940 | 0.963 | 0.518 | 0.876 | 47.440 | 0.210 |
 | XD_noPAR | 0.997 | 1.000 | 0.022 | 0.990 | 7.040 | 0.494 |
 | XD_noEscape | 1.000 | 1.000 | 0.020 | 1.000 | 12.240 | 0.711 |
+| XD_noEscapeKeepXIST | 1.000 | 1.000 | 0.007 | 1.000 | 9.280 | 0.913 |
+| XD_noXIST | 1.000 | 1.000 | 0.011 | 1.000 | 15.480 | 0.712 |
 | XD_noVariable | 1.000 | 1.000 | 0.005 | 1.000 | 14.160 | 0.854 |
 | XD_noSubject | 1.000 | 1.000 | 0.005 | 1.000 | 14.560 | 0.839 |
 | XD_noXIC | 0.990 | 1.000 | 0.027 | 0.986 | 16.200 | 0.671 |
@@ -199,14 +201,14 @@ Prior-strength sensitivity (kappa = 1 was fixed in advance; none is selected fro
 - **XD_noXIC**, genes selected in >= 50% of outer folds (12): AKAP17A (1.00), ASMTL (1.00), CD99 (1.00), DHRSX (1.00), SLC25A6 (1.00), IL3RA (1.00), PUDP (1.00), CSF2RA (0.96), P2RY8 (0.80), KDM6A (0.80), SMC1A (0.68), EIF1AX (0.64)
 - **EN_noXIC**, genes selected in >= 50% of outer folds (10): ASMTL (1.00), HDAC5 (0.84), PPM1G (0.84), RASA3 (0.76), TEF (0.68), UBE2O (0.60), CDC25B (0.56), SLC25A6 (0.52), TAPBP (0.52), ZG16B (0.52)
 
-- SHAP (held-out, fold-wise) **XDOSENET** top 10: XIST [escape], JPX [escape], ASMTL [PAR], SLC25A6 [PAR], PUDP [escape], DHRSX [PAR], IL3RA [PAR], AKAP17A [PAR], CSF2RA [PAR], CD99 [PAR]
-  - share of attribution by category: PAR 0.53, escape 0.47
+- SHAP (held-out, fold-wise) **XDOSENET** top 10: XIST [XIST], JPX [escape], ASMTL [PAR], SLC25A6 [PAR], PUDP [escape], DHRSX [PAR], IL3RA [PAR], AKAP17A [PAR], CSF2RA [PAR], CD99 [PAR]
+  - share of attribution by category: PAR 0.53, escape 0.33, XIST 0.13
 - SHAP (held-out, fold-wise) **XD_noXIC** top 10: AKAP17A [PAR], ASMTL [PAR], IL3RA [PAR], SLC25A6 [PAR], CD99 [PAR], PUDP [escape], DHRSX [PAR], CSF2RA [PAR], KDM6A [escape], SMC1A [escape]
   - share of attribution by category: PAR 0.61, escape 0.32, autosomal 0.06, variable 0.01, subject 0.01
 - SHAP (held-out, fold-wise) **EN_noXIC** top 10: ASMTL [PAR], HDAC5 [autosomal], PPM1G [autosomal], VPS54 [autosomal], RASA3 [autosomal], TAPBP [autosomal], MAP7D1 [autosomal], TEF [autosomal], WRNIP1 [autosomal], SUN2 [autosomal]
   - share of attribution by category: autosomal 0.88, PAR 0.10, subject 0.02, escape 0.01, unresolved_X 0.00, other 0.00, variable 0.00
-- SHAP (held-out, fold-wise) **RF** top 10: PSMA1 [autosomal], TSIX [unresolved_X], ASMTL [PAR], XIST [escape], GALNT1 [autosomal], SLC25A6 [PAR], RBIS [autosomal], HDAC5 [autosomal], SUGT1 [autosomal], SDAD1 [autosomal]
-  - share of attribution by category: autosomal 0.78, PAR 0.09, escape 0.06, unresolved_X 0.05, subject 0.01, variable 0.00
+- SHAP (held-out, fold-wise) **RF** top 10: PSMA1 [autosomal], TSIX [unresolved_X], ASMTL [PAR], XIST [XIST], GALNT1 [autosomal], SLC25A6 [PAR], RBIS [autosomal], HDAC5 [autosomal], SUGT1 [autosomal], SDAD1 [autosomal]
+  - share of attribution by category: autosomal 0.78, PAR 0.09, unresolved_X 0.05, XIST 0.05, escape 0.02, subject 0.01, variable 0.00
 - All-sample RF SHAP as in the paper (descriptive only): top 5 224590_at, 215936_s_at, 224588_at, 219033_at, 36553_at (paper: 235446_at, 227671_at, 215936_s_at, 36553_at, 221728_x_at).
 
 | model | genes_with_attribution | spearman_rank_correlation | overlap_top20_with_DE_top20 | median_DE_rank_of_SHAP_top20 |
@@ -227,7 +229,7 @@ Prior-strength sensitivity (kappa = 1 was fixed in advance; none is selected fro
 - Over-representation, terms with FDR < 0.05: {'DE_down_in_TS / GO_CC': 3, 'DE_down_in_TS / KEGG': 1, 'DE_up_in_TS / GO_BP': 18, 'DE_up_in_TS / GO_MF': 8, 'DE_up_in_TS / KEGG': 61, 'DE_up_in_TS / Reactome': 26, 'stable_EN_noXIC / GO_MF': 16, 'stable_EN_noXIC / KEGG': 2, 'stable_XDOSENET / GO_CC': 2, 'stable_XDOSENET / GO_MF': 2, 'stable_XDOSENET / KEGG': 1, 'stable_XDOSENET / Reactome': 3, 'stable_XD_noDosageGenes / GO_BP': 67, 'stable_XD_noDosageGenes / GO_CC': 2, 'stable_XD_noDosageGenes / GO_MF': 10, 'stable_XD_noDosageGenes / Reactome': 115, 'stable_XD_noXIC / GO_CC': 2, 'stable_XD_noXIC / GO_MF': 8, 'stable_XD_noXIC / KEGG': 1, 'stable_XD_noXIC / Reactome': 3}.
 - Pre-ranked GSEA (limma t), sets with FDR < 0.05: {'GO_CC': 14, 'KEGG': 29, 'Reactome': 129}.
 - STRING network: {'nodes': 41, 'edges': 9, 'min_score': 700, 'hubs': ['SLC25A6', 'ASMTL', 'CSF2RA', 'PXN', 'AKAP17A', 'CD99', 'DHRSX', 'FLNA', 'IL3RA', 'JAK3']}.
-- Context datasets (cultured non-blood cells, direction only): {'GSE264742:female_donor_45X_vs_46XX': {'genes': 23, 'same_direction': 18}, 'GSE264742:male_donor1_45X_vs_46XY': {'genes': 23, 'same_direction': 13}, 'GSE264742:male_donor2_45X_vs_46XY': {'genes': 23, 'same_direction': 13}, 'GSE271780:iPSC_granulosa_45X_vs_46XX': {'genes': 21, 'same_direction': 15}}.
+- Context datasets (cultured non-blood cells, direction only): {'stable_XDOSENET | GSE264742:female_donor_45X_vs_46XX': '11/12', 'stable_EN | GSE264742:female_donor_45X_vs_46XX': '1/1', 'stable_LASSO | GSE264742:female_donor_45X_vs_46XX': '1/1', 'stable_XD_noXIC | GSE264742:female_donor_45X_vs_46XX': '9/11', 'stable_EN_noXIC | GSE264742:female_donor_45X_vs_46XX': '7/9', 'stable_XD_noDosageGenes | GSE264742:female_donor_45X_vs_46XX': '4/6', 'stable_XDOSENET | GSE264742:male_donor1_45X_vs_46XY': '9/12', 'stable_EN | GSE264742:male_donor1_45X_vs_46XY': '1/1', 'stable_LASSO | GSE264742:male_donor1_45X_vs_46XY': '1/1', 'stable_XD_noXIC | GSE264742:male_donor1_45X_vs_46XY': '8/11', 'stable_EN_noXIC | GSE264742:male_donor1_45X_vs_46XY': '4/9', 'stable_XD_noDosageGenes | GSE264742:male_donor1_45X_vs_46XY': '2/6', 'stable_XDOSENET | GSE264742:male_donor2_45X_vs_46XY': '9/12', 'stable_EN | GSE264742:male_donor2_45X_vs_46XY': '1/1', 'stable_LASSO | GSE264742:male_donor2_45X_vs_46XY': '1/1', 'stable_XD_noXIC | GSE264742:male_donor2_45X_vs_46XY': '7/11', 'stable_EN_noXIC | GSE264742:male_donor2_45X_vs_46XY': '4/9', 'stable_XD_noDosageGenes | GSE264742:male_donor2_45X_vs_46XY': '2/6', 'stable_XDOSENET | GSE271780:iPSC_granulosa_45X_vs_46XX': '9/10', 'stable_EN | GSE271780:iPSC_granulosa_45X_vs_46XX': '0/0', 'stable_LASSO | GSE271780:iPSC_granulosa_45X_vs_46XX': '0/0', 'stable_XD_noXIC | GSE271780:iPSC_granulosa_45X_vs_46XX': '10/11', 'stable_EN_noXIC | GSE271780:iPSC_granulosa_45X_vs_46XX': '5/9', 'stable_XD_noDosageGenes | GSE271780:iPSC_granulosa_45X_vs_46XX': '3/6'}.
 
 | list | library | term | overlap | set_size | fold_enrichment | fdr |
 |---|---|---|---|---|---|---|
@@ -283,7 +285,7 @@ Top GSEA sets (FDR < 0.05):
 
 ## 9. External validation (H4)
 
-Frozen on all of GSE46687; scaled by the pre-declared within-sample rank rule; applied once (2 recorded run(s)). Threshold 0.5.
+Frozen on all of GSE46687; scaled by the pre-declared within-sample rank rule; applied once (4 recorded run(s)). Threshold 0.5.
 
 | model | status | n_features | accuracy | balanced_accuracy | balanced_accuracy_ci_low | balanced_accuracy_ci_high | recall | specificity | roc_auc | pr_auc | mcc | brier |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -300,7 +302,7 @@ Frozen on all of GSE46687; scaled by the pre-declared within-sample rank rule; a
 
 **Discrimination versus calibration.** ROC-AUC measures whether TS samples are ranked above controls; it does not depend on the threshold. Balanced accuracy at the pre-declared threshold of 0.5 also needs the probabilities to be calibrated on the new platform. External ROC-AUC: X-DoseNet 1.000, Elastic Net 1.000, X-DoseNet without XIC 1.000, Elastic Net without XIC 0.764; LR / RF / SVM (ANOVA-selected genes) 0.566 / 0.473 / 0.346.
 
-Post-hoc description of the shift (no threshold or model was changed after the test): external z-score SD (training = 1) = 2.66; fraction of external values with |z| > 3 = 0.17; fraction of external genes with TPM = 0 per sample (tied lowest rank) = 0.22. RNA-seq has exact zeros where the array has a noise floor, so within-sample ranks spread differently and all external samples move toward the training TS side. Recalibrating on external labels would be tuning on the test cohort and was not done; a future cohort-level calibration rule would have to be fixed before any further test.
+Post-hoc description of the shift (no threshold or model was changed after the test): external z-score SD (training = 1) = 2.66; fraction of external values with |z| > 3 = 0.17; fraction of external genes with TPM = 0 per sample (tied lowest rank) = 0.22. Each gene ranks differently within a sample on the two platforms, and these gene-specific offsets move all external samples toward the training TS side; zeros and ties are not the cause (see external_shift_*.csv). Recalibrating on external labels would be tuning on the test cohort and was not done; a future cohort-level calibration rule would have to be fixed before any further test.
 
 Frozen signature genes changing in the same direction in GSE126712 as their training coefficients imply: EN 6/10, EN_noXIC 4/8, XDOSENET 20/20, XD_noXIC 19/19.
 
@@ -368,7 +370,7 @@ Internal nested CV of the same rank-based pipeline (for comparison with the exte
 - **H2**, XDOSENET vs EN: corrected resampled t-test p < 0.05 for no metric; pooled bootstrap interval excludes zero for ['log_loss', 'brier']. Selection stability 0.85 [0.82, 0.89] vs 0.40 [0.31, 0.49] (intervals do not overlap; repeated folds share people, so the intervals are descriptive).
   Against randomly reassigned priors (E7): genome/balanced_accuracy_mean p = 0.032, genome/roc_auc_mean p = 0.032, genome/log_loss_mean p = 0.032, genome/pooled_log_loss p = 0.032, genome/stability p = 0.032, genome/mean_jaccard p = 0.032, chrX/balanced_accuracy_mean p = 0.097, chrX/roc_auc_mean p = 0.129, chrX/log_loss_mean p = 0.032, chrX/pooled_log_loss p = 0.032, chrX/stability p = 0.032, chrX/mean_jaccard p = 0.032. With 30 shuffles the smallest attainable p is 0.032, i.e. the real prior beat every shuffle.
   Reading: the prior's effect on predictive performance is not established at this sample size; an effect is claimed only where the corrected test, the bootstrap interval and the permutation control agree.
-- **H3** (SHAP finds meaningful contributors): the held-out SHAP attribution concentrates on PAR (53%), escape (47%). Genes such as XIST and PAR1 genes are expected from the karyotype itself; this confirms the mechanism, not new biology.
+- **H3** (SHAP finds meaningful contributors): the held-out SHAP attribution concentrates on PAR (53%), escape (33%), XIST (13%). Genes such as XIST and PAR1 genes are expected from the karyotype itself; this confirms the mechanism, not new biology.
 - **H4** (transfer to GSE126712): the ranking transfers for the penalised linear models (ROC-AUC X-DoseNet 1.000, without XIC 1.000; Elastic Net without XIC 0.764); same-direction genes EN 6/10, EN_noXIC 4/8, XDOSENET 20/20, XD_noXIC 19/19. The calibrated decision does not transfer: at the pre-declared threshold, balanced accuracy is 0.536 for X-DoseNet and 0.500 for Elastic Net. H4 is supported for the signature's direction and ranking, not for its use as a fixed-threshold classifier across platforms.
 
 ## 11. Limitations and stages that did not run
@@ -484,17 +486,17 @@ Each item below is read from a file written by the pipeline or by the test suite
 | Mapping | GSE46687: GPL570 probe sets mapped to current HGNC symbols | PASS | 41664 unique, 1701 multi-gene (not used at gene level), 11310 unmapped; 19963 genes |
 | Batch | GSE46687: scan batch versus karyotype | NOTE | groups completely confounded with scan date; spike-in-only model AUC 0.92 (section 3). Reported, not corrected (correction is impossible) |
 | Solver | nested_cv: Eq. (4) fits reached the KKT tolerance | PASS | 75/75 selected fits converged; max KKT violation 2.0e-05 (relative tolerance 1e-6 x max(1, lambda)) |
-| Solver | ablation: Eq. (4) fits reached the KKT tolerance | PASS | 325/325 selected fits converged; max KKT violation 2.8e-05 (relative tolerance 1e-6 x max(1, lambda)) |
+| Solver | ablation: Eq. (4) fits reached the KKT tolerance | PASS | 375/375 selected fits converged; max KKT violation 2.8e-05 (relative tolerance 1e-6 x max(1, lambda)) |
 | Solver | sensitivity: Eq. (4) fits reached the KKT tolerance | PASS | 125/125 selected fits converged; max KKT violation 3.0e-05 (relative tolerance 1e-6 x max(1, lambda)) |
 | Solver | rank_bridge: Eq. (4) fits reached the KKT tolerance | PASS | 125/125 selected fits converged; max KKT violation 2.0e-05 (relative tolerance 1e-6 x max(1, lambda)) |
 | Splits | Identical outer folds for every model, sample IDs recorded | PASS | 25 outer folds, 36 samples each, seed 42 (outer_fold_assignments.csv) |
 | Annotation | Sources, versions and hashes recorded | PASS | 11 sources with SHA-256 (GRCh38); missing: none |
 | Annotation | Prior free of evaluation-cohort information | PASS | excluded: Liang 2026 [24] (derived from GSE46687 and GSE126712 (training and external cohorts)); Zhang 2020 [13] (derived from GSE126712 (external cohort)); Qi 2023 [20] (derived from GSE46687 (training cohort)); Xue 2022 [21] (derived from GSE46687 (training cohort)); Sim 2025 [22] (uses GSE46687) |
-| External | GSE126712 scored once with a frozen bundle | NOTE | 2 recorded run(s); first 2026-12-09T07:39:15+00:00; frozen bundle SHA-256 c7b7856f09108f6d… |
+| External | GSE126712 scored once with a frozen bundle | NOTE | 4 recorded run(s); first 2026-12-09T07:39:15+00:00; frozen bundle SHA-256 c7b7856f09108f6d… |
 | External | Frozen before scoring; same configuration | PASS | frozen 2026-12-09T07:39:15+00:00, scored 2026-12-09T07:39:22+00:00, config 0ca8aab6e8d6 |
 | Reproducibility | All model stages ran with one scientific configuration | PASS | config hash(es): ['0ca8aab6e8d6']; package versions in reproducibility_manifest.json |
 
-Automated tests, run 2026-12-09T14:01:02.928712+05:30: 47 passed, 0 failed, 0 skipped of 47.
+Automated tests, run 2026-12-15T11:38:26.911139+05:30: 47 passed, 0 failed, 0 skipped of 47.
 
 | safeguard | test | result |
 |---|---|---|
