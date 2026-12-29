@@ -7,7 +7,8 @@ public cohorts GSE46687 (development, PBMC microarray) and GSE126712 (independen
 research tool. It is not clinically validated and is not a substitute for karyotyping.
 
 Results: [`results/reports/final_summary_report.md`](results/reports/final_summary_report.md) ·
-Setup: [`docs/WINDOWS_SETUP.md`](docs/WINDOWS_SETUP.md) · Implementation choices: [`docs/METHODS_NOTES.md`](docs/METHODS_NOTES.md)
+Setup: [`docs/WINDOWS_SETUP.md`](docs/WINDOWS_SETUP.md) · Implementation choices: [`docs/METHODS_NOTES.md`](docs/METHODS_NOTES.md) ·
+Reproducing the paper: [`docs/REPRODUCE.md`](docs/REPRODUCE.md)
 
 ## Quick start (Windows PowerShell)
 
@@ -86,6 +87,8 @@ external test, batch negative controls, and a reproduction of the paper's fixed 
 | baseline | fixed probe-level baseline on linear probe sets | `train --models baseline` |
 | reference baselines | XIST alone, mean PAR1, Elastic Net on PAR + escape with w = 1; 1,000-shuffle E7 | `reviewer` |
 | robustness | B_g = 1 and prior-source variants, learned weights (fwelnet-style), matched-k stability, grouped SHAP, post-hoc rank score on GSE126712 | `robustness` |
+| threshold failure | score distributions, zeros and ties, label-free re-standardisation, fold refits | `calibration-shift` |
+| external check | rescores the committed frozen models and compares with the committed table | `verify-external --refit` |
 
 ## Supported inputs
 

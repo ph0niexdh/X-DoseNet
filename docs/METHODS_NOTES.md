@@ -92,3 +92,16 @@ Added after an internal pre-submission review; all use the same 25 outer folds a
 
 Outputs: `results/tables/GSE46687/robustness_*.csv`, `results/tables/GSE126712/external_rank_score.csv`,
 `results/figures/png/robustness_stability.png`.
+
+## Second editorial review (December 2026)
+
+- **XIST is its own reporting class** (`evidence_scoring.with_report_class`). XIST is transcribed only from the inactive X;
+  escape genes are expressed from both X chromosomes. Its evidence score (S = 1) and every model are unchanged. Two E6
+  ablations separate the two: escape genes removed with XIST kept, and XIST alone removed.
+- **Cause of the external threshold failure** (`python run.py calibration-shift`, post hoc, recorded in the lock file).
+  This corrects the earlier note, which attributed the shift to RNA-seq zeros. Gene-specific array-to-sequencing offsets
+  account for 91% of the variance of the external z-scores; none of the signature genes is zero in an external control;
+  tying the lowest 22% of ranks in held-out training samples changes nothing; and standardising each gene with the
+  external cohort's own mean and SD, without labels, restores the 0.5 threshold for X-DoseNet but not for the Elastic Net.
+- **Solver check**: with unequal w_j on the L1 term, the solver matches SciPy L-BFGS-B on a split-variable form of the same
+  objective (`tests/test_weighted_elastic_net.py`), and differs from the glmnet convention that also scales the ridge term.

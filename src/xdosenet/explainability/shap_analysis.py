@@ -9,6 +9,7 @@ import pandas as pd
 from scipy.stats import spearmanr
 
 from ..annotation.annotation_provenance import load_annotation
+from ..annotation.evidence_scoring import with_report_class
 from ..config import Config, write_manifest
 from ..evaluation.baseline import classifiers, make_pipeline
 from ..evaluation.data import build_cv_data, load_training
@@ -36,7 +37,7 @@ def run_explain(cfg: Config, name: str) -> dict:
     tdir = cfg.out("tables", name, "x").parent
     sdir = cfg.out("tables", name, "shap", "x").parent
     d, ds = build_cv_data(cfg, name)
-    ann = load_annotation(cfg)
+    ann = with_report_class(load_annotation(cfg))
     specs = {**core_specs(), **ablation_specs()}
     summary, missing, rank_tables = {}, [], {}
     for m in EXPLAIN:

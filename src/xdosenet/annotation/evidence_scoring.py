@@ -37,6 +37,14 @@ def classify(row: pd.Series, thr: float, min_n: int) -> tuple[str, str, str]:
     return ("unresolved_blood_supported", "unresolved_X", "low") if supported else ("unresolved", "unresolved_X", "low")
 
 
+def with_report_class(annot: pd.DataFrame) -> pd.DataFrame:
+    """Annotation for reporting: XIST is its own class, because it is transcribed only from the inactive X, whereas
+    escape genes are expressed from both. Penalties and gene filters use the evidence key and are not affected."""
+    a = annot.copy()
+    a.loc[a["evidence_key"] == "xi_specific", "category"] = "XIST"
+    return a
+
+
 def tissue_relevance(row: pd.Series, min_n: int) -> str:
     if row["chromosome"] != "X":
         return "not applicable"

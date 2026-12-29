@@ -5,6 +5,7 @@ import networkx as nx
 import pandas as pd
 
 from ..annotation.annotation_provenance import load_annotation, source_path
+from ..annotation.evidence_scoring import with_report_class
 from ..config import Config, write_manifest
 from ..ingestion.dataset_adapter import ExpressionDataset
 from ..logging_config import get_logger
@@ -38,7 +39,7 @@ def gene_lists(cfg: Config, name: str) -> dict[str, set[str]]:
 
 def run_biology(cfg: Config, name: str) -> dict:
     bdir = cfg.out("tables", name, "biology", "x").parent
-    ann = load_annotation(cfg)
+    ann = with_report_class(load_annotation(cfg))
     ds = ExpressionDataset.load(cfg.path("processed"), name)
     universe = set(ds.var["gene"]) - {""}
     lists = gene_lists(cfg, name)
@@ -88,7 +89,7 @@ def _network(cfg: Config, name: str, lists: dict, bdir) -> dict:
         seeds |= set(d[d["fdr"] < 0.05].sort_values("p_value").index[: n_max - len(seeds)])
     G = load_string(links, info, seeds, cfg["network"]["string_min_score"])
     nodes, edges = network_tables(G)
-    ann = load_annotation(cfg)
+    ann = with_report_class(load_annotation(cfg))
     nodes = nodes.join(ann[["chromosome", "category"]], on="gene")
     nodes["in_signature"] = nodes["gene"].isin(set().union(*(v for k, v in lists.items() if k.startswith("stable_"))))
     nodes.to_csv(bdir / "ppi_nodes.csv", index=False)

@@ -1,0 +1,10 @@
+item,value,note
+"zero fraction per sample, all genes",0.22388469073607611,"post hoc, descriptive; no model or threshold changed"
+"zero fraction per sample, X-DoseNet signature genes",0.018518518518518517,"post hoc, descriptive; no model or threshold changed"
+genes with no zero in any external sample,0.6635264483627205,"post hoc, descriptive; no model or threshold changed"
+"external z SD, all genes",2.6580686537824407,"post hoc, descriptive; no model or threshold changed"
+SD of per-gene mean shift (platform offset),2.533396693203158,"post hoc, descriptive; no model or threshold changed"
+root mean within-gene variance,0.8045061610007109,"post hoc, descriptive; no model or threshold changed"
+share of z variance from per-gene offsets,0.9083934851442469,"post hoc, descriptive; no model or threshold changed"
+"external z SD, genes never zero",2.8097089195179468,"post hoc, descriptive; no model or threshold changed"
+"SD of per-gene offset, genes never zero",2.6794767907333092,"post hoc, descriptive; no model or threshold changed"

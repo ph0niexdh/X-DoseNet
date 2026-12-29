@@ -17,7 +17,7 @@ MODEL_LABEL = {"LR": "Logistic regression", "RF": "Random forest", "SVM": "SVM (
                "RFE": "RFE + LR", "EN": "Elastic Net + LR", "XDOSENET": "X-DoseNet", "EN_noXIC": "Elastic Net, no XIC",
                "XD_noXIC": "X-DoseNet, no XIC"}
 GROUP_COLOR = {"control": SLOTS[0], "TS": SLOTS[1]}
-CATEGORY_COLOR = {"PAR": SLOTS[7], "escape": SLOTS[1], "variable": SLOTS[3], "subject": SLOTS[0], "unresolved_X": "#8a8984",
+CATEGORY_COLOR = {"XIST": SLOTS[2], "PAR": SLOTS[7], "escape": SLOTS[1], "variable": SLOTS[3], "subject": SLOTS[0], "unresolved_X": "#8a8984",
                   "autosomal": "#b8b7b0", "other": "#d6d5cf"}
 SEQ = "Blues"
 DIV = matplotlib.colors.LinearSegmentedColormap.from_list("div", ["#2a78d6", "#f2f1ed", "#e34948"])

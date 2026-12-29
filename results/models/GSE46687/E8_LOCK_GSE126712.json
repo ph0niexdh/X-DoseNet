@@ -1,0 +1,87 @@
+{
+  "runs": [
+    {
+      "utc": "2026-12-09T07:39:15+00:00",
+      "frozen_sha256": "c7b7856f09108f6d3e320deddac64be397a55d75924bda937775fc933464d0fa",
+      "reason": "first and only planned use"
+    },
+    {
+      "utc": "2026-12-15T06:00:51+00:00",
+      "frozen_sha256": "c2f1f13fd6a0f0f067d3c651d2481f3f60831f6f1fdd91410d5052f2c7619a60",
+      "reason": "reviewer-requested baselines (XIST alone, mean PAR1, Elastic Net on PAR + escape with w = 1)",
+      "models": [
+        "XIST_ONLY",
+        "PAR1_MEAN",
+        "EN_PARescape",
+        "XD_PARescape",
+        "EN_PARescape_noXIC",
+        "XD_PARescape_noXIC"
+      ]
+    },
+    {
+      "utc": "2026-12-17T14:15:24+00:00",
+      "reason": "post-hoc within-sample rank score of the frozen X-DoseNet signature (threshold from training)",
+      "models": [
+        "rank_score_XDOSENET",
+        "rank_score_XD_noXIC"
+      ],
+      "signatures": {
+        "XDOSENET": {
+          "up": [],
+          "down": [
+            "AKAP17A",
+            "ASMTL",
+            "CA5BP1",
+            "CD99",
+            "CD99P1",
+            "CSF2RA",
+            "DHRSX",
+            "EIF1AX",
+            "FUNDC1",
+            "IL3RA",
+            "JPX",
+            "KDM6A",
+            "P2RY8",
+            "PUDP",
+            "SLC25A6",
+            "SMC1A",
+            "TXLNG",
+            "XIST",
+            "ZBED1",
+            "ZFX"
+          ]
+        },
+        "XD_noXIC": {
+          "up": [],
+          "down": [
+            "AKAP17A",
+            "ASMTL",
+            "CA5BP1",
+            "CD99",
+            "CD99P1",
+            "CSF2RA",
+            "DHRSX",
+            "EIF1AX",
+            "FUNDC1",
+            "IL3RA",
+            "KDM6A",
+            "P2RY8",
+            "PUDP",
+            "SLC25A6",
+            "SMC1A",
+            "TXLNG",
+            "USP9X",
+            "ZBED1",
+            "ZFX"
+          ]
+        }
+      },
+      "status": "attempt 1 stopped by a coding error (metric key name) after scoring and before any output was written; rerun once with the key corrected, no other change; completed on retry",
+      "retry_utc": "2026-12-17T14:16:30+00:00"
+    },
+    {
+      "utc": "2026-12-29T03:18:41+00:00",
+      "reason": "post-hoc diagnostics of the threshold failure (score distributions, zeros, label-free re-standardisation, fold refits)"
+    }
+  ]
+}

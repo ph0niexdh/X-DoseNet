@@ -32,6 +32,15 @@ def without_escape(names, cat, chrom):
     return cat != "escape"
 
 
+def without_escape_keep_xist(names, cat, chrom):
+    """Conventional escape genes removed; XIST, which is made only by the inactive X, is kept."""
+    return (cat != "escape") | (names == "XIST")
+
+
+def without_xist_only(names, cat, chrom):
+    return names != "XIST"
+
+
 def without_variable(names, cat, chrom):
     return cat != "variable"
 
@@ -65,6 +74,8 @@ def ablation_specs() -> dict[str, ModelSpec]:
          ElasticNetSpec("XD_noDosageGenes", "No PAR/escape/variable genes", True, gene_filter=without_dosage_genes),
          ElasticNetSpec("XD_noPAR", "Without PAR", True, gene_filter=without_par),
          ElasticNetSpec("XD_noEscape", "Without escape", True, gene_filter=without_escape),
+         ElasticNetSpec("XD_noEscapeKeepXIST", "Without escape genes, XIST kept", True, gene_filter=without_escape_keep_xist),
+         ElasticNetSpec("XD_noXIST", "Without XIST only", True, gene_filter=without_xist_only),
          ElasticNetSpec("XD_noVariable", "Without variable", True, gene_filter=without_variable),
          ElasticNetSpec("XD_noSubject", "Without subject", True, gene_filter=without_subject),
          ElasticNetSpec("XD_noXIC", "Without XIST/TSIX/JPX", True, gene_filter=without_xist),

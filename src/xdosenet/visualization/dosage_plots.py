@@ -41,7 +41,7 @@ def fig_xci_expression(T, out, dpi):
         p.set_facecolor(CATEGORY_COLOR[c]), p.set_alpha(0.75)
     ax.axhline(0, color=INK2, lw=0.8)
     ax.set_xticks(range(len(cats)), [f"{c}\n(n={len(v)})" for c, v in zip(cats, data)])
-    ax.set_ylabel("log2 FC (TS - control)"), ax.set_title("Expression change by XCI category (one-X dosage expected for PAR/escape)")
+    ax.set_ylabel("log2 FC (TS - control)"), ax.set_title("Expression change by class (XIST, one gene, not shown)")
     rows = pd.DataFrame({"category": cats, "n": [len(v) for v in data], "median_log2fc": [v.median() for v in data],
                          "fraction_down": [(v < 0).mean() for v in data]})
     return save(fig, out, "fig10_xci_category_expression", rows, dpi)
@@ -112,9 +112,10 @@ def fig_ablation(T, out, dpi):
 
 ABLATION_LABEL = {
     "XDOSENET": "X-DoseNet, all genes", "XD_DC": "X-DoseNet + category scores D_c", "XD_noSubject": "X-DoseNet without subject",
-    "XD_noVariable": "X-DoseNet without variable escape", "XD_noEscape": "X-DoseNet without escape", "XD_noPAR": "X-DoseNet without PAR",
+    "XD_noVariable": "X-DoseNet without variable escape", "XD_noEscape": "X-DoseNet without escape and XIST",
+    "XD_noEscapeKeepXIST": "X-DoseNet without escape, XIST kept", "XD_noXIST": "X-DoseNet without XIST", "XD_noPAR": "X-DoseNet without PAR",
     "XD_noXIC": "X-DoseNet without XIST/TSIX/JPX", "XD_noDosageGenes": "X-DoseNet without PAR/escape/variable",
-    "XD_Xlinked": "X-DoseNet, X-linked genes only", "XD_PARescape": "X-DoseNet, PAR + escape only", "EN": "Elastic Net, all genes",
+    "XD_Xlinked": "X-DoseNet, X-linked genes only", "XD_PARescape": "X-DoseNet, PAR + escape + XIST only", "EN": "Elastic Net, all genes",
     "EN_noXIC": "Elastic Net without XIST/TSIX/JPX", "EN_autosomal": "Elastic Net, autosomal only"}
 
 

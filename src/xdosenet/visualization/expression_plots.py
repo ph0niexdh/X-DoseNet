@@ -19,9 +19,9 @@ def fig_volcano(T, out, dpi):
     sig = d["fdr"] < 0.05
     ax.scatter(d.loc[~sig, "log2_fold_change"], -np.log10(d.loc[~sig, "p_value"]), s=5, color="#dcdbd5", lw=0, label="FDR ≥ 0.05")
     names = {"autosomal": "autosomal", "other": "other", "unresolved_X": "X, no XCI call", "subject": "subject to XCI",
-             "variable": "variable escape", "escape": "escape", "PAR": "PAR"}
+             "variable": "variable escape", "escape": "escape", "PAR": "PAR", "XIST": "XIST"}
     colors = {**CATEGORY_COLOR, "autosomal": "#7d7c76", "other": "#7d7c76", "unresolved_X": "#3d3c38"}
-    for c in ("autosomal", "other", "unresolved_X", "subject", "variable", "escape", "PAR"):
+    for c in ("autosomal", "other", "unresolved_X", "subject", "variable", "escape", "PAR", "XIST"):
         k = sig & (d["category"].fillna("other") == c)
         if k.any():
             ax.scatter(d.loc[k, "log2_fold_change"], -np.log10(d.loc[k, "p_value"]), s=10 if c in ("autosomal", "other") else 28,

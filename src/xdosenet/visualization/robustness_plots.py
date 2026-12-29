@@ -51,3 +51,38 @@ def robustness_figure(cfg, name: str = "GSE46687"):
     fig.tight_layout()
     data = pd.concat([pd.DataFrame(rows), mk.assign(panel="b").drop(columns="note")], ignore_index=True)
     return save(fig, cfg.path("results") / "figures", "robustness_stability", data, cfg["figures"]["dpi"] if "figures" in cfg.raw else 300)
+
+
+def shift_figure(cfg, external: str = "GSE126712"):
+    """External threshold failure: X-DoseNet scores before and after label-free re-centring, and the genes behind it."""
+    from .style import CATEGORY_COLOR, GROUP_COLOR
+    setup()
+    tdir = cfg.path("results") / "tables" / external
+    s = pd.read_csv(need(tdir / "external_shift_sample_logits.csv"))
+    c = pd.read_csv(need(tdir / "external_shift_contributions.csv"))
+    s = s[s["model"] == "XDOSENET"]
+    g = c[(c["model"] == "XDOSENET") & c["item"].str.startswith("gene ")].copy()
+    g["gene"] = g["item"].str[5:]
+    g = g.sort_values("mean")
+    fig, ax = plt.subplots(1, 2, figsize=(8.2, 3.9), gridspec_kw={"width_ratios": [1.1, 1]})
+    rng = np.random.default_rng(0)
+    sets = ["training", "external", "external, re-centred"]
+    for i, k in enumerate(sets):
+        for y, off, lab in ((0, -0.17, "control"), (1, 0.17, "TS")):
+            v = s[(s["set"] == k) & (s["y"] == y)]["logit"]
+            ax[0].scatter(i + off + rng.uniform(-0.07, 0.07, len(v)), v, s=20, color=GROUP_COLOR[lab], lw=0.4, edgecolor="white",
+                          label=lab if i == 0 else None, zorder=3)
+    ax[0].axhline(0, color=INK2, lw=1, ls="--")
+    ax[0].text(2.45, 0.35, "threshold 0.5", ha="right", fontsize=8, color=INK2)
+    ax[0].set_xticks(range(3), ["GSE46687\n(training)", "GSE126712\n(as frozen)", "GSE126712\n(re-centred,\nno labels)"])
+    ax[0].set_ylabel("X-DoseNet score (log-odds of TS)")
+    ax[0].set_title("(a) Scores", loc="left")
+    ax[0].legend(loc="upper left")
+    ax[1].barh(range(len(g)), g["mean"], color=["#e34948" if v > 0 else "#2a78d6" for v in g["mean"]])
+    ax[1].set_yticks(range(len(g)), g["gene"], fontsize=7.5)
+    ax[1].axvline(0, color=INK2, lw=0.8)
+    ax[1].set_xlabel("Shift in control score (log-odds)")
+    ax[1].set_title("(b) Gene contributions", loc="left")
+    fig.tight_layout()
+    data = pd.concat([s.assign(panel="a"), g.assign(panel="b")], ignore_index=True)
+    return save(fig, cfg.path("results") / "figures", "external_shift", data, 300)

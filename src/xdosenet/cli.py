@@ -255,6 +255,25 @@ def robustness(dataset: str = typer.Option("GSE46687"), external: str = typer.Op
     _run("robustness", f)
 
 
+@app.command("calibration-shift")
+def calibration_shift(dataset: str = typer.Option("GSE46687"), external: str = typer.Option("GSE126712")):
+    """Post hoc diagnostics of the external threshold failure (no model or threshold is changed)."""
+    def f(cfg):
+        from .evaluation.calibration_shift import run_shift
+        run_shift(cfg, dataset, external)
+    _run("calibration-shift", f)
+
+
+@app.command("verify-external")
+def verify(dataset: str = typer.Option("GSE46687"), external: str = typer.Option("GSE126712"),
+           refit: bool = typer.Option(False, help="Also refit X-DoseNet and the Elastic Net and compare coefficients.")):
+    """Reproduce the committed external results from the committed frozen models (for a fresh clone)."""
+    def f(cfg):
+        from .evaluation.calibration_shift import verify_external
+        verify_external(cfg, dataset, external, refit)
+    _run("verify-external", f)
+
+
 @app.command()
 def report(dataset: str = typer.Option("GSE46687"), external: Optional[str] = typer.Option("GSE126712")):
     """Figures, tables and the final summary report."""
@@ -311,6 +330,16 @@ def run_all(dataset: str = typer.Option("GSE46687"), external: Optional[str] = t
     if external and not skip_external:
         steps += [("rank bridge", lambda: run_bridge(cfg, dataset, external)),
                   ("external validation E8", lambda: _validate_once(cfg, external, dataset, v))]
+    from .evaluation import reviewer as rv, robustness as rb
+    from .evaluation.permutation_fixed import run_permutation_fixed
+    steps += [("reference baselines", lambda: rv.run_internal(cfg, dataset)),
+              ("E7, 1,000 fixed-parameter shuffles", lambda: run_permutation_fixed(cfg, dataset, 1000)),
+              ("robustness", lambda: (rb.run_prior_robustness(cfg, dataset), rb.matched_k_stability(cfg, dataset),
+                                      rb.grouped_shap(cfg, dataset)))]
+    if external and not skip_external:
+        from .evaluation.calibration_shift import run_shift, verify_external
+        steps += [("external results check", lambda: verify_external(cfg, dataset, external)),
+                  ("calibration shift", lambda: run_shift(cfg, dataset, external))]
     steps.append(("figures and report", lambda: build_report(cfg, dataset, external, make_all(cfg))))
     failed = []
     for i, (label, fn) in enumerate(steps, 1):

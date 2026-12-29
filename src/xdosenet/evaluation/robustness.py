@@ -26,7 +26,7 @@ from scipy.stats import rankdata
 from sklearn.metrics import roc_auc_score
 
 from ..annotation.annotation_provenance import load_annotation
-from ..annotation.evidence_scoring import classify, penalty_weights
+from ..annotation.evidence_scoring import classify, penalty_weights, with_report_class
 from ..config import Config, write_manifest
 from ..feature_selection.dosage_weighted_elastic_net import fit, lambda_max
 from ..feature_selection.stability import nogueira
@@ -245,7 +245,7 @@ def matched_k_stability(cfg: Config, name: str, ks=(5, 10, 15, 20)) -> pd.DataFr
 
 # --------------------------------------------------------------------------------------------- grouped SHAP
 def grouped_shap(cfg: Config, name: str, models=("XDOSENET", "XD_noXIC", "EN", "EN_noXIC")) -> pd.DataFrame:
-    a = load_annotation(cfg)
+    a = with_report_class(load_annotation(cfg))
     sdir = cfg.path("results") / "tables" / name / "shap"
     rows = []
     for m in models:

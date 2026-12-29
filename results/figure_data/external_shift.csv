@@ -1,0 +1,111 @@
+model,set,y,logit,note,panel,item,mean,min,max,coef,external_control_z,training_control_z,zero_fraction_controls,gene
+XDOSENET,training,0.0,-5.523596281091336,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,0.0,-6.091792535201629,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,0.0,-6.8443227941616485,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,0.0,-6.865858619510144,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,0.0,-6.628291865797438,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,0.0,-7.5734781470840815,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,0.0,-8.06854939015567,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,0.0,-7.216098797487051,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,0.0,-5.579595751281534,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,0.0,-6.281978647676576,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,6.793215326946788,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,5.433019414755976,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,6.618816025430155,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,6.458951442868893,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,8.173849743502677,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,7.154818682330884,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,8.372201042020201,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,8.04445972632185,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,7.112340165992933,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,6.4420299927338665,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,6.968496519210124,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,5.570799347357301,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,5.181568151229781,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,6.193061677512212,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,5.790182838300767,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,5.647861065411451,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,8.692043484656189,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,8.281057970781532,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,7.722940260552852,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,5.356669718659833,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,6.227103930499688,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,6.454345397275613,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,7.598017071851034,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,7.525078118968981,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,7.288898636134112,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,training,1.0,6.357688700626094,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,1.0,16.29141892562374,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,1.0,16.694744722426748,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,0.0,2.166702817013629,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,1.0,16.93916303572846,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,1.0,16.831091191643107,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,1.0,17.295423258997285,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,1.0,16.469485501502938,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,0.0,2.867233008661597,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,1.0,14.68251226030003,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,1.0,15.73130991810889,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,0.0,3.3243670274592105,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,0.0,3.671394724357995,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,0.0,-0.2415148148278456,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,0.0,3.154271654046829,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,0.0,2.630339437226336,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,1.0,16.193953237377347,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,1.0,15.778631296474243,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,0.0,1.9702757910790707,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,0.0,4.222973891456437,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,1.0,17.254698418869886,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,1.0,16.110391935809844,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,0.0,3.5653390837611694,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,0.0,2.838563161029808,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,0.0,3.893881720897334,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,0.0,2.467682466449485,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,1.0,14.046943762230852,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,external,0.0,2.1952890554239204,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",1.0,9.07563236903284,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",1.0,10.90383808934083,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",0.0,-4.50105368496194,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",1.0,9.984211729738307,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",1.0,9.425710149114908,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",1.0,9.93015089567422,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",1.0,10.313651732890367,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",0.0,-2.1006118179211506,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",1.0,7.880664460375694,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",1.0,9.53433022755186,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",0.0,-2.404355920176114,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",0.0,-1.8160758588548809,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",0.0,-4.900723152377269,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",0.0,-2.9187385362587013,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",0.0,-2.897183096995636,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",1.0,9.468252653757862,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",1.0,10.164534196111626,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",0.0,-4.312532528600968,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",0.0,-0.5104833260026882,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",1.0,10.990848005797371,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",1.0,9.151984506791893,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",0.0,-2.9740308339717827,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",0.0,-3.098339197712297,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",0.0,-1.3442582538035288,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",0.0,-3.9708922737676793,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",1.0,7.384295813714184,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,"external, re-centred",0.0,-3.369362631623756,"post hoc, descriptive; no model or threshold changed",a,,,,,,,,,
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene ZFX,-1.5960903479312465,,,-0.2391896113805774,7.602680047035163,0.9297717266495908,0.0,ZFX
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene JPX,-0.4877832762465241,,,-0.3427691592407316,2.2370459330969625,0.8139795250017494,0.0,JPX
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene KDM6A,-0.4679653765239526,,,-0.346035147283507,2.4486086233954434,1.0962449106407155,0.0,KDM6A
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene CA5BP1,-0.2461096078910875,,,-0.3919759180695562,1.6817158175567288,1.0538466129812187,0.0,CA5BP1
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene IL3RA,-0.2076548927351655,,,-0.3176252787961007,1.432051993434963,0.7782788003117876,0.0,IL3RA
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene DHRSX,-0.0004821417888573,,,-0.3139910060669899,1.0162146771058616,1.0146791497195946,0.0,DHRSX
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene CD99,0.0305325575791094,,,-0.4814653440052945,0.9570588413531584,1.020474740252776,0.0,CD99
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene ZBED1,0.0306358934214057,,,-0.2790115171634141,0.8066832012826463,0.9164847382688868,0.0,ZBED1
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene CSF2RA,0.0778129305483021,,,-0.4862152543042387,1.158290442976842,1.3183284711124472,0.0,CSF2RA
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene CD99P1,0.0857201051006815,,,-0.442335739589031,0.8844975301534025,1.0782872184574113,0.0,CD99P1
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene XIST,0.1384285905779669,,,-0.6227062460156372,1.2955162282532078,1.5178178214421263,0.0,XIST
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene FUNDC1,0.4796087672722978,,,-0.357991869385094,-0.2184341628249349,1.1212855578941403,0.0,FUNDC1
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene P2RY8,0.6890176139141403,,,-0.3690736327397172,-0.8262833058560494,1.0406005698611247,0.0,P2RY8
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene AKAP17A,1.0244566771383592,,,-0.4968242891603961,-0.9154862186355908,1.146523830972956,0.0,AKAP17A
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene ASMTL,1.1232406927716498,,,-0.5229351631165668,-0.6658163358777307,1.4821376974242324,0.0,ASMTL
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene EIF1AX,1.1893560155067224,,,-0.322321483692599,-2.509319309652215,1.180648860887178,0.0,EIF1AX
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene SLC25A6,1.5234149058808055,,,-0.5485456192441536,-1.3801591090536802,1.397029975019098,0.0,SLC25A6
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene PUDP,1.7377972654806657,,,-0.5332665215233682,-1.884707465527456,1.3740706413680353,0.0,PUDP
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene TXLNG,1.9000665913901456,,,-0.4564781356653057,-2.905763979018107,1.2566842149591249,0.0,TXLNG
+XDOSENET,,,,"post hoc, descriptive; no model or threshold changed",b,gene SMC1A,2.409553249767505,,,-0.4363244970794157,-4.395822971756394,1.126565218446323,0.0,SMC1A

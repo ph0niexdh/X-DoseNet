@@ -200,8 +200,8 @@ def build_report(cfg: Config, name: str, external: str | None, figures: dict | N
                 g = sd[sd["model"] == "(all genes)"].set_index("item")["value"]
                 L += ["Post-hoc description of the shift (no threshold or model was changed after the test): "
                       + "; ".join(f"{i} = {v:.2f}" for i, v in g.items()) + ". "
-                      "RNA-seq has exact zeros where the array has a noise floor, so within-sample ranks spread differently and all "
-                      "external samples move toward the training TS side. Recalibrating on external labels would be tuning on the test "
+                      "Each gene ranks differently within a sample on the two platforms, and these gene-specific offsets move all "
+                      "external samples toward the training TS side; zeros and ties are not the cause (see external_shift_*.csv). Recalibrating on external labels would be tuning on the test "
                       "cohort and was not done; a future cohort-level calibration rule would have to be fixed before any further test.", ""]
             dr = read(cfg.path("results") / "tables" / external / "external_signature_direction.csv")
             if dr is not None:

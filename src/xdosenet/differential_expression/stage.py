@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 
 from ..annotation.annotation_provenance import load_annotation
-from ..annotation.evidence_scoring import penalty_weights, prioritisation
+from ..annotation.evidence_scoring import penalty_weights, prioritisation, with_report_class
 from ..config import Config, write_manifest
 from ..evaluation.data import load_training
 from ..logging_config import get_logger
@@ -21,7 +21,8 @@ def run_de(cfg: Config, name: str) -> dict:
     fdr = cfg["differential_expression"]["fdr"]
     lin, lg = load_training(cfg, name, "linear"), load_training(cfg, name, "log2")
     y = lin.y
-    ann = load_annotation(cfg)
+    base = load_annotation(cfg)
+    ann = with_report_class(base)
     out: dict = {}
     extra = lin.var[["gene", "map_status"]]
     w_lin = welch_table(lin.X, y, False).join(extra)
@@ -45,7 +46,7 @@ def run_de(cfg: Config, name: str) -> dict:
     out["genes_tested"], out["gene_sig"] = len(gene), int((gene["fdr"] < fdr).sum())
     gene.sort_values("D_score", ascending=False).head(200).to_csv(tdir / "dosage_prioritisation_descriptive.csv")
     Z = (Xg - Xg.mean()) / Xg.std(ddof=0).replace(0, np.nan)
-    cat = ann["category"].reindex(Xg.columns)
+    cat = base["category"].reindex(Xg.columns)
     scores = pd.DataFrame({c: Z.loc[:, (cat == c).to_numpy()].mean(axis=1) for c in SCORE_CATEGORIES})
     scores.join(lg.obs["group"]).to_csv(tdir / "dosage_category_scores_descriptive.csv")
     try:
