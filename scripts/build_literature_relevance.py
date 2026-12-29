@@ -29,7 +29,7 @@ SOURCES = {
     "pone.0100076.pdf": ("Rajpathak 2014 [14]", "10.1371/journal.pone.0100076"),
     "ijms-26-00975.pdf": ("Byun 2025 [16]", "10.3390/ijms26030975"),
     "42003_2025_Article_7699.pdf": ("Suntharalingham 2025 [17]", "10.1038/s42003-025-07699-4"),
-    "41525_2025_Article_467.pdf": ("Just 2025 [18]", "10.1038/s41525-025-00467-5"),
+    "41525_2025_Article_467.pdf": ("Just 2025 [18]", "10.1038/s41525-025-00467-7"),
 }
 WORDLIKE = {"REST", "GK", "XK", "AR", "F8", "F9", "MID1", "NOX1", "SMS", "PIM2", "MAX", "TAZ", "CLIC2", "NHS", "XIC"}
 
